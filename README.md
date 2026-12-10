@@ -42,20 +42,21 @@ donggyeong-sanchaek/
 
 `index.html`을 브라우저로 열면 됩니다. (이미지 경로가 상대 경로라 파일로 열어도 동작합니다.)
 
-## 배포 (GitHub Pages) — 사용자 확인 후 진행
+## 배포 (GitHub Pages) — 배포 완료
+
+- 사이트: <https://hacks0921.github.io/donggyeong-sanchaek/>
+- 저장소: <https://github.com/hacks0921/donggyeong-sanchaek> (공개)
+- Pages 설정: `main` 브랜치 / `(root)`, HTTPS 적용
+
+수정한 내용을 올리려면 `main` 브랜치에 commit·push하면 1~2분 뒤 사이트에 반영됩니다.
 
 ```bash
-cd donggyeong-sanchaek
-git init -b main
-git add .
-git commit -m "동경산책 3개 지점 홍보 사이트"
-git remote add origin https://github.com/hacks0921/donggyeong-sanchaek.git
-git push -u origin main
-# GitHub 저장소 → Settings → Pages → Branch: main / (root) → Save
-# 주소: https://hacks0921.github.io/donggyeong-sanchaek/
+git add -A
+git commit -m "문구 수정"
+git push origin main
 ```
 
-배포 뒤 `index.html`의 `<link rel="canonical">`과 `og:image` 주소가 실제 주소와 같은지 확인해 주세요.
+`index.html`의 `<link rel="canonical">`, `og:url`, `og:image`, `twitter:image` 주소는 위 배포 주소 기준으로 맞춰 두었습니다.
 
 ## 문구·정보 수정 위치
 
