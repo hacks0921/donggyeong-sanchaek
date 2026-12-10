@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>동경산책 憧憬散策 | 일본 가정식 · 롤 정식 — 석촌호수 · 서울대입구 · 성신여대</title>
-<meta name="description" content="정갈한 일본 가정식과 롤 정식, 동경산책. 송리단길 석촌호수점, 샤로수길 서울대입구점, 성신여대 본점까지 서울 세 곳에서 매일 11:30–21:00 같은 온도로 차려냅니다.">
+<title>동경산책 憧憬散策 | 카카오맵 초밥맛집 1·2위 — 사케롤·스키야키, 석촌호수·서울대입구·성신여대</title>
+<meta name="description" content="카카오맵 초밥맛집 1위·2위에 오른 두 매장. 생연어 사케롤과 보글보글 스키야키, 계절 한정 메뉴까지. 2017년 성신여대 1호점에서 시작한 일본 가정식, 송리단길·샤로수길·성신여대 세 지점 직영.">
 <meta name="theme-color" content="#FAF7F2">
 <link rel="canonical" href="https://hacks0921.github.io/donggyeong-sanchaek/">
 
@@ -12,14 +12,17 @@
 <meta property="og:type" content="restaurant">
 <meta property="og:site_name" content="동경산책 憧憬散策">
 <meta property="og:url" content="https://hacks0921.github.io/donggyeong-sanchaek/">
-<meta property="og:title" content="동경산책 憧憬散策 | 도심 속 작은 일본, 따뜻한 한 상">
-<meta property="og:description" content="스키야키 나베정식과 사케롤 정식. 석촌호수점 · 서울대입구점 · 성신여대점.">
-<meta property="og:image" content="https://hacks0921.github.io/donggyeong-sanchaek/img/hero.jpg">
+<meta property="og:title" content="카카오맵 초밥맛집 1위와 2위가 같은 이름입니다 — 동경산책">
+<meta property="og:description" content="생연어 사케롤, 보글보글 스키야키. 2017년 성신여대에서 시작해 석촌호수·서울대입구·성신여대 세 곳에서 같은 온도로 차려냅니다.">
+<meta property="og:image" content="https://hacks0921.github.io/donggyeong-sanchaek/images/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://hacks0921.github.io/donggyeong-sanchaek/img/hero.jpg">
+<meta name="twitter:image" content="https://hacks0921.github.io/donggyeong-sanchaek/images/og.jpg">
 
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%2322201E'/%3E%3Ctext x='50' y='70' font-size='54' text-anchor='middle' fill='%23FAF7F2' font-family='serif'%3E%E6%9D%B1%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/png" sizes="512x512" href="images/favicon-mark.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,15 +34,15 @@
 <style>
 /* =========================================================
    동경산책 憧憬散策 — promotional one-pager
-   수정 안내: 본문 문구는 요소 안의 텍스트를 그대로 고치면 됩니다.
-   메뉴·지점 정보는 파일 아래쪽 스크립트의 데이터에서 관리합니다.
+   사진: 동경산책 공식 인스타그램(@d.k.sancheck) 실제 촬영본
+   문구·가격은 요소 안의 텍스트를 고치면 됩니다.
    ========================================================= */
 
 :root{
   --cream:#FAF7F2;
   --cream-2:#F3EBDE;
   --paper:#FFFDF9;
-  --ink:#22201E;
+  --ink:#1B1A18;
   --ink-2:#3E3831;
   --wood:#6B4F35;
   --wood-soft:#8A6A4B;
@@ -48,256 +51,265 @@
   --muted:#7B7167;
   --serif:"Noto Serif KR","Nanum Myeongjo",serif;
   --sans:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Helvetica Neue",sans-serif;
-  --maxw:1120px;
+  --maxw:1140px;
   --radius:20px;
-  --shadow:0 24px 60px -34px rgba(34,32,30,.42);
+  --shadow:0 26px 60px -34px rgba(34,32,30,.45);
   --ease:cubic-bezier(.22,.61,.36,1);
 }
 
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{
-  margin:0;
-  background:var(--cream);
-  color:var(--ink);
-  font-family:var(--sans);
-  font-size:16px;
-  line-height:1.75;
-  letter-spacing:-.01em;
-  word-break:keep-all;
-  overflow-x:hidden;
+  margin:0;background:var(--cream);color:var(--ink);
+  font-family:var(--sans);font-size:16px;line-height:1.75;
+  letter-spacing:-.01em;word-break:keep-all;overflow-x:hidden;
 }
 img{max-width:100%;display:block;height:auto}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-h1,h2,h3,h4{font-family:var(--serif);font-weight:600;line-height:1.35;letter-spacing:-.02em;margin:0}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:600;line-height:1.32;letter-spacing:-.02em;margin:0}
 p{margin:0}
 ul,ol{margin:0;padding:0;list-style:none}
 :focus-visible{outline:2px solid var(--matcha);outline-offset:3px;border-radius:6px}
 
 .wrap{width:min(100% - 40px,var(--maxw));margin-inline:auto}
-.section{padding-block:clamp(64px,9vw,116px)}
-.section--tight{padding-block:clamp(48px,6vw,76px)}
-section[id]{scroll-margin-top:76px}
+.section{padding-block:clamp(64px,8.5vw,110px)}
+.section--tight{padding-block:clamp(46px,6vw,76px)}
+section[id]{scroll-margin-top:78px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 
 /* ── 공통 타이포 ─────────────────────────────────────── */
 .eyebrow{
   display:inline-flex;align-items:center;gap:.6em;
-  font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;
-  color:var(--wood);
+  font-size:11.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--wood);
 }
-.eyebrow::before{content:"";width:26px;height:1px;background:currentColor;opacity:.55}
-.sec-head{max-width:640px;margin-bottom:clamp(32px,4vw,52px)}
-.sec-head h2{font-size:clamp(27px,4.2vw,42px);margin:.5em 0 .35em}
+.eyebrow::before{content:"";width:24px;height:1px;background:currentColor;opacity:.6}
+.sec-head{max-width:660px;margin-bottom:clamp(28px,4vw,48px)}
+.sec-head h2{font-size:clamp(26px,4vw,40px);margin:.45em 0 .4em;line-height:1.28}
 .sec-head p{color:var(--muted);font-size:15.5px}
 .jp{font-family:var(--serif);font-size:.72em;letter-spacing:.16em;color:var(--wood-soft);opacity:.9}
 
 /* ── 버튼 ────────────────────────────────────────────── */
 .btn{
   display:inline-flex;align-items:center;justify-content:center;gap:.5em;
-  min-height:52px;padding:0 26px;border-radius:999px;
-  font-size:15px;font-weight:600;letter-spacing:-.01em;
+  min-height:54px;padding:0 26px;border-radius:999px;
+  font-size:15px;font-weight:700;letter-spacing:-.01em;
   transition:transform .25s var(--ease),background-color .25s,color .25s,box-shadow .25s,border-color .25s;
   white-space:nowrap;
 }
 .btn:hover{transform:translateY(-2px)}
-.btn--primary{background:var(--ink);color:var(--cream);box-shadow:0 14px 28px -18px rgba(34,32,30,.8)}
+.btn--primary{background:var(--ink);color:var(--cream);box-shadow:0 16px 30px -20px rgba(27,26,24,.9)}
 .btn--primary:hover{background:#000}
+.btn--accent{background:#B4442C;color:#FFF6F1;box-shadow:0 16px 30px -18px rgba(180,68,44,.8)}
+.btn--accent:hover{background:#9E3A24}
 .btn--wood{background:var(--wood);color:#FFF9F0}
 .btn--wood:hover{background:#5C432C}
-.btn--ghost{border:1px solid rgba(34,32,30,.22);color:var(--ink)}
-.btn--ghost:hover{background:rgba(34,32,30,.05);border-color:rgba(34,32,30,.4)}
-.btn--light{border:1px solid rgba(250,247,242,.4);color:var(--cream)}
-.btn--light:hover{background:rgba(250,247,242,.12)}
-.btn--sm{min-height:42px;padding:0 18px;font-size:13.5px}
+.btn--ghost{border:1px solid rgba(27,26,24,.22);color:var(--ink)}
+.btn--ghost:hover{background:rgba(27,26,24,.05);border-color:rgba(27,26,24,.4)}
+.btn--light{border:1px solid rgba(250,247,242,.45);color:var(--cream);background:rgba(250,247,242,.06)}
+.btn--light:hover{background:rgba(250,247,242,.16)}
+.btn--sm{min-height:44px;padding:0 18px;font-size:13.5px}
 .btn__ico{width:16px;height:16px;flex:none}
 
 /* ── 헤더 ────────────────────────────────────────────── */
 .header{
-  position:sticky;top:0;z-index:60;
-  background:rgba(250,247,242,.82);
-  -webkit-backdrop-filter:saturate(140%) blur(14px);
-  backdrop-filter:saturate(140%) blur(14px);
+  position:fixed;inset:0 0 auto 0;z-index:60;color:#FFFDF9;
+  transition:background-color .35s,border-color .35s,color .35s,box-shadow .35s;
   border-bottom:1px solid transparent;
-  transition:border-color .3s,box-shadow .3s;
 }
-.header.is-scrolled{border-bottom-color:var(--line);box-shadow:0 10px 30px -26px rgba(34,32,30,.5)}
-.header__inner{display:flex;align-items:center;gap:22px;height:66px}
-.logo{display:flex;align-items:center;gap:10px;margin-right:auto}
-.logo__mark{
-  width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--cream);
-  display:grid;place-items:center;font-family:var(--serif);font-size:16px;flex:none;
+.header.is-scrolled{
+  background:rgba(250,247,242,.94);color:var(--ink);
+  -webkit-backdrop-filter:saturate(140%) blur(14px);backdrop-filter:saturate(140%) blur(14px);
+  border-bottom-color:var(--line);box-shadow:0 10px 30px -26px rgba(27,26,24,.5);
 }
-.logo__text{display:flex;flex-direction:column;line-height:1.15}
-.logo__text strong{font-family:var(--serif);font-size:17px;font-weight:600;letter-spacing:-.01em}
-.logo__text span{font-family:var(--serif);font-size:10.5px;letter-spacing:.34em;color:var(--wood-soft)}
-.nav{display:flex;gap:26px;font-size:14.5px;font-weight:500}
-.nav a{position:relative;padding:4px 0;color:var(--ink-2)}
+.header__inner{display:flex;align-items:center;gap:20px;height:72px}
+.logo{display:flex;align-items:center;gap:11px;margin-right:auto;min-width:0}
+.logo__img{
+  width:46px;height:46px;flex:none;border-radius:50%;
+  background:#fff;box-shadow:0 8px 20px -12px rgba(0,0,0,.6);
+  transition:width .3s,height .3s;
+}
+.header.is-scrolled .logo__img{width:40px;height:40px;box-shadow:0 6px 16px -12px rgba(0,0,0,.5)}
+.logo__text{display:flex;flex-direction:column;line-height:1.12;min-width:0}
+.logo__text strong{font-family:var(--serif);font-size:17.5px;font-weight:600;letter-spacing:-.01em;white-space:nowrap}
+.logo__text span{font-family:var(--serif);font-size:10px;letter-spacing:.32em;opacity:.75;white-space:nowrap}
+.nav{display:flex;gap:24px;font-size:14.5px;font-weight:600}
+.nav a{position:relative;padding:4px 0;opacity:.9}
 .nav a::after{
-  content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--ink);
+  content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:currentColor;
   transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease);
 }
 .nav a:hover::after{transform:scaleX(1)}
 .header__cta{display:flex;align-items:center;gap:10px}
-.header__tel{font-size:14px;font-weight:600;letter-spacing:.01em;color:var(--ink-2)}
-.nav-toggle{display:none;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);place-items:center}
-.nav-toggle span{display:block;width:17px;height:1.5px;background:var(--ink);position:relative}
-.nav-toggle span::before,.nav-toggle span::after{content:"";position:absolute;left:0;width:17px;height:1.5px;background:var(--ink)}
+.header__tel{font-size:13.5px;font-weight:700;opacity:.9;white-space:nowrap}
+.header .btn--primary{background:#FFFDF9;color:var(--ink)}
+.header.is-scrolled .btn--primary{background:var(--ink);color:var(--cream)}
+.nav-toggle{display:none;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.35);place-items:center}
+.header.is-scrolled .nav-toggle{border-color:var(--line)}
+.nav-toggle span{display:block;width:17px;height:1.5px;background:currentColor;position:relative}
+.nav-toggle span::before,.nav-toggle span::after{content:"";position:absolute;left:0;width:17px;height:1.5px;background:currentColor}
 .nav-toggle span::before{top:-6px}
 .nav-toggle span::after{top:6px}
 
 /* ── 히어로 ──────────────────────────────────────────── */
-.hero{position:relative;padding-block:clamp(28px,5vw,64px) clamp(48px,7vw,96px);overflow:hidden}
-.hero::before{
-  content:"";position:absolute;inset:0;
+.hero{position:relative;min-height:min(94svh,880px);display:grid;align-items:end;color:#FFFDF9;overflow:hidden;isolation:isolate}
+.hero__bg{position:absolute;inset:0;z-index:-2}
+.hero__bg img{width:100%;height:100%;object-fit:cover;object-position:58% 46%}
+.hero__scrim{
+  position:absolute;inset:0;z-index:-1;
   background:
-    radial-gradient(60% 70% at 88% 12%,rgba(74,103,65,.10),transparent 62%),
-    radial-gradient(48% 50% at 4% 92%,rgba(107,79,53,.10),transparent 66%);
-  pointer-events:none;
+    linear-gradient(180deg,rgba(16,14,12,.62) 0%,rgba(16,14,12,.18) 32%,rgba(16,14,12,.55) 68%,rgba(16,14,12,.88) 100%),
+    linear-gradient(92deg,rgba(16,14,12,.7) 0%,rgba(16,14,12,.25) 52%,rgba(16,14,12,0) 78%);
 }
-.hero__grid{position:relative;display:grid;grid-template-columns:1.06fr .94fr;gap:clamp(28px,5vw,64px);align-items:center}
+.hero__inner{position:relative;width:min(100% - 40px,var(--maxw));margin-inline:auto;padding-block:clamp(120px,17vh,180px) clamp(34px,6vh,64px)}
+.hero__badge{
+  display:inline-flex;align-items:center;gap:.55em;padding:8px 15px;border-radius:999px;
+  background:rgba(199,161,90,.18);border:1px solid rgba(231,205,153,.55);
+  font-size:12.5px;font-weight:700;letter-spacing:.02em;color:#F6E3BE;
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+}
 .hero h1{
-  font-size:clamp(34px,5.6vw,60px);line-height:1.24;letter-spacing:-.035em;margin:18px 0 0;
+  font-size:clamp(32px,5.4vw,62px);line-height:1.2;letter-spacing:-.035em;
+  margin:18px 0 0;max-width:15em;text-shadow:0 2px 24px rgba(0,0,0,.35);
 }
-.hero h1 em{font-style:normal;color:var(--wood);position:relative}
-.hero__lead{margin-top:22px;font-size:clamp(15px,1.5vw,17px);color:var(--ink-2);max-width:29em}
-.hero__meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
-.chip{
-  display:inline-flex;align-items:center;gap:.45em;
-  padding:7px 13px;border-radius:999px;background:rgba(255,253,249,.8);
-  border:1px solid var(--line);font-size:12.5px;font-weight:500;color:var(--ink-2);
+.hero h1 em{font-style:normal;color:#F0C979}
+.hero__lead{margin-top:20px;font-size:clamp(14.5px,1.5vw,17px);max-width:31em;color:rgba(255,253,249,.9)}
+.hero__actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero__note{margin-top:14px;font-size:12.5px;color:rgba(255,253,249,.66)}
+.hero__trust{
+  display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:26px;padding-top:20px;
+  border-top:1px solid rgba(255,253,249,.22);font-size:12.5px;color:rgba(255,253,249,.8);
 }
-.chip--dot::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--matcha)}
-.hero__actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.hero__note{margin-top:16px;font-size:12.5px;color:var(--muted)}
-.hero__media{position:relative}
-.hero__media figure{
-  position:relative;margin:0;border-radius:180px 180px 22px 22px;overflow:hidden;
-  box-shadow:var(--shadow);background:var(--cream-2);
-}
-.hero__media img{width:100%;aspect-ratio:4/5;object-fit:cover}
-.hero__seal{
-  position:absolute;right:-6px;bottom:-14px;
-  width:104px;height:104px;border-radius:50%;
-  background:var(--cream);border:1px solid var(--line);
-  display:grid;place-content:center;text-align:center;gap:2px;
-  box-shadow:0 18px 40px -26px rgba(34,32,30,.6);
-}
-.hero__seal strong{display:block;font-family:var(--serif);font-size:26px;line-height:1;color:var(--ink)}
-.hero__seal span{font-size:10px;letter-spacing:.16em;color:var(--muted)}
+.hero__trust b{color:#FFFDF9;font-weight:700}
+
+/* ── 실시간 영업 상태 띠 ─────────────────────────────── */
+.livestrip{background:var(--ink);color:rgba(250,247,242,.82);font-size:13px}
+.livestrip__inner{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;padding-block:13px}
+.livestrip__label{font-weight:700;color:#F0C979;letter-spacing:.04em;font-size:12px;text-transform:uppercase}
+.livestrip a{display:inline-flex;align-items:center;gap:7px;font-weight:600;white-space:nowrap}
+.livestrip a:hover{color:#FFFDF9}
+.dot{width:7px;height:7px;border-radius:50%;background:#8C8478;flex:none}
+.dot[data-state="open"]{background:#7BD389;box-shadow:0 0 0 3px rgba(123,211,137,.2)}
+.dot[data-state="break"]{background:#E0B268}
+.livestrip__right{margin-left:auto;display:flex;gap:16px}
 
 /* ── 숫자 띠 ─────────────────────────────────────────── */
-.stats{border-block:1px solid var(--line);background:rgba(255,253,249,.55)}
+.stats{border-bottom:1px solid var(--line);background:var(--paper)}
 .stats__grid{display:grid;grid-template-columns:repeat(4,1fr)}
-.stat{padding:26px 22px;text-align:center;border-left:1px solid var(--line)}
+.stat{padding:28px 22px;text-align:center;border-left:1px solid var(--line)}
 .stat:first-child{border-left:0}
-.stat b{display:block;font-family:var(--serif);font-size:clamp(22px,2.6vw,30px);font-weight:600;letter-spacing:-.02em}
-.stat span{display:block;margin-top:4px;font-size:12px;color:var(--muted);letter-spacing:.02em}
+.stat b{display:block;font-family:var(--serif);font-size:clamp(21px,2.6vw,29px);font-weight:600;letter-spacing:-.02em;color:var(--ink)}
+.stat b span{font-size:.62em;color:var(--wood)}
+.stat span{display:block;margin-top:6px;font-size:12px;color:var(--muted);letter-spacing:.02em}
 
-/* ── 상황별 추천 ─────────────────────────────────────── */
-.segmented{
-  display:inline-flex;padding:5px;gap:4px;border-radius:999px;
-  background:var(--cream-2);border:1px solid var(--line);flex-wrap:wrap;
+/* ── 이유 3 ──────────────────────────────────────────── */
+.reasons{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,28px)}
+.reason{background:var(--paper);border:1px solid var(--line);border-radius:calc(var(--radius) + 2px);padding:clamp(22px,2.6vw,30px)}
+.reason b{
+  display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;
+  background:var(--cream-2);font-family:var(--serif);font-size:13px;color:var(--wood);margin-bottom:14px;
 }
+.reason h3{font-size:18px;margin-bottom:.4em}
+.reason p{font-size:14px;color:var(--muted)}
+
+/* ── 오늘의 한 상 (상황별) ───────────────────────────── */
+.segmented{display:inline-flex;padding:5px;gap:4px;border-radius:999px;background:var(--cream-2);border:1px solid var(--line);flex-wrap:wrap}
 .segmented button{
-  padding:11px 20px;border-radius:999px;font-size:14px;font-weight:600;color:var(--ink-2);
+  padding:11px 20px;border-radius:999px;font-size:14px;font-weight:700;color:var(--ink-2);
   transition:background-color .25s,color .25s,box-shadow .25s;
 }
-.segmented button[aria-selected="true"]{background:var(--paper);color:var(--ink);box-shadow:0 6px 16px -12px rgba(34,32,30,.7)}
+.segmented button[aria-selected="true"],.segmented button[aria-pressed="true"]{background:var(--paper);color:var(--ink);box-shadow:0 6px 16px -12px rgba(27,26,24,.7)}
 .segmented button:hover{color:var(--ink)}
 
-.pick{margin-top:26px;position:relative}
-.pick__panel{display:none;grid-template-columns:1fr 1.05fr;gap:clamp(24px,4vw,54px);align-items:center;
+.pick{margin-top:24px;position:relative}
+.pick__panel{
+  display:none;grid-template-columns:1.02fr 1fr;gap:0;align-items:stretch;
   background:var(--paper);border:1px solid var(--line);border-radius:calc(var(--radius) + 8px);
-  padding:clamp(18px,2.6vw,32px);box-shadow:var(--shadow)}
+  overflow:hidden;box-shadow:var(--shadow);
+}
 .pick__panel.is-active{display:grid;animation:fadeUp .5s var(--ease) both}
 @keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-.pick__img{border-radius:var(--radius);overflow:hidden;background:var(--cream-2)}
-.pick__img img{width:100%;aspect-ratio:4/3;object-fit:cover}
-.pick__body{padding:clamp(4px,1vw,14px) clamp(2px,1.6vw,22px) clamp(4px,1vw,14px) 0}
-.pick__kicker{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--matcha);font-weight:600}
-.pick__body h3{font-size:clamp(22px,2.8vw,30px);margin:.42em 0 .5em}
+.pick__img{position:relative;min-height:340px;background:var(--cream-2)}
+.pick__img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pick__body{padding:clamp(24px,3.4vw,44px);display:flex;flex-direction:column;justify-content:center}
+.pick__kicker{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--matcha);font-weight:700}
+.pick__body h3{font-size:clamp(22px,2.8vw,31px);margin:.4em 0 .5em;line-height:1.3}
 .pick__body > p{color:var(--ink-2);font-size:15px}
-.pick__list{margin-top:20px;display:grid;gap:10px}
-.pick__list li{display:flex;gap:10px;font-size:14.5px;color:var(--ink-2)}
+.pick__list{margin-top:18px;display:grid;gap:9px}
+.pick__list li{display:flex;gap:10px;font-size:14px;color:var(--ink-2)}
 .pick__list li::before{content:"—";color:var(--wood-soft);flex:none}
-.pick__price{
-  margin-top:22px;padding-top:16px;border-top:1px dashed var(--line);
-  font-size:13.5px;color:var(--muted);
-}
-.pick__price strong{color:var(--ink);font-weight:600}
+.pick__price{margin-top:20px;padding-top:14px;border-top:1px dashed var(--line);font-size:13.5px;color:var(--muted)}
+.pick__price strong{color:var(--ink);font-weight:700;font-size:16px}
 .pick__actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
 
 /* ── 메뉴 ────────────────────────────────────────────── */
-.menu-bar{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-bottom:26px}
-.menu-bar__label{font-size:12.5px;letter-spacing:.12em;color:var(--muted);font-weight:600}
+.menu-bar{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-bottom:24px}
+.menu-bar__label{font-size:12.5px;letter-spacing:.1em;color:var(--muted);font-weight:700}
 .menu-bar .segmented button{padding:8px 15px;font-size:13px}
-.menu-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:clamp(24px,3.4vw,46px);align-items:start}
+.menu-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(24px,3.4vw,46px);align-items:start}
 .menu-visual{position:sticky;top:92px}
 .menu-visual figure{margin:0;border-radius:var(--radius);overflow:hidden;background:var(--cream-2);box-shadow:var(--shadow)}
-.menu-visual img{width:100%;aspect-ratio:5/6;object-fit:cover;transition:opacity .35s}
-.menu-visual figcaption{
-  margin-top:14px;font-size:12.5px;color:var(--muted);display:flex;gap:8px;align-items:baseline;
-}
+.menu-visual img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:opacity .35s}
+.menu-visual figcaption{margin-top:12px;font-size:12.5px;color:var(--muted);display:flex;gap:8px;align-items:baseline}
 .menu-visual figcaption b{font-family:var(--serif);color:var(--wood);font-weight:600;letter-spacing:.06em}
 
-.tabs{display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-bottom:8px}
-.tabs button{
-  position:relative;padding:12px 16px;font-size:15px;font-weight:600;color:var(--muted);
-  transition:color .25s;
-}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-bottom:4px}
+.tabs button{position:relative;padding:12px 15px;font-size:15px;font-weight:700;color:var(--muted);transition:color .25s}
 .tabs button[aria-selected="true"]{color:var(--ink)}
-.tabs button[aria-selected="true"]::after{
-  content:"";position:absolute;left:12px;right:12px;bottom:-1px;height:2px;background:var(--ink);border-radius:2px;
-}
+.tabs button[aria-selected="true"]::after{content:"";position:absolute;left:12px;right:12px;bottom:-1px;height:2px;background:var(--ink);border-radius:2px}
 .tabs button:hover{color:var(--ink)}
-.tabs button .cnt{font-size:11px;font-weight:600;color:var(--wood-soft);margin-left:4px;vertical-align:super}
+.tabs button .cnt{font-size:11px;font-weight:700;color:var(--wood-soft);margin-left:4px;vertical-align:super}
 
 .menu-list{display:none}
 .menu-list.is-active{display:block;animation:fadeUp .4s var(--ease) both}
-.menu-list__head{display:none}
-.mi{
-  display:grid;grid-template-columns:1fr auto;gap:18px;align-items:start;
-  padding:18px 2px;border-bottom:1px solid var(--line);
-}
+.mi{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:start;padding:17px 2px;border-bottom:1px solid var(--line)}
 .mi__top{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
 .mi h4{font-size:17px;font-weight:600;letter-spacing:-.01em}
 .mi__desc{margin-top:5px;font-size:13.5px;color:var(--muted);line-height:1.65}
-.price{
-  text-align:right;font-size:14.5px;font-weight:600;color:var(--ink);white-space:pre-line;
-  font-variant-numeric:tabular-nums;line-height:1.5;min-width:88px;
-}
+.mi__hook{margin-top:6px;font-size:13px;color:var(--wood);font-weight:600}
+.price{text-align:right;font-size:14.5px;font-weight:700;color:var(--ink);white-space:pre-line;font-variant-numeric:tabular-nums;line-height:1.5;min-width:88px}
 .price .sub{font-weight:500;color:var(--muted);font-size:12.5px}
-.badge{
-  display:inline-block;padding:2px 8px;border-radius:999px;font-size:10.5px;font-weight:700;
-  letter-spacing:.04em;vertical-align:middle;
-}
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:10.5px;font-weight:800;letter-spacing:.04em;vertical-align:middle}
 .badge--signature{background:var(--ink);color:var(--cream)}
 .badge--hot{background:rgba(74,103,65,.12);color:var(--matcha)}
-.menu-note{margin-top:20px;font-size:12.5px;color:var(--muted);line-height:1.7}
+.badge--season{background:rgba(180,68,44,.12);color:#B4442C}
+.menu-note{margin-top:18px;font-size:12.5px;color:var(--muted);line-height:1.7}
+
+/* ── 시즌 한정 ───────────────────────────────────────── */
+.season{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(22px,4vw,54px);
+  background:linear-gradient(140deg,#FFFDF9,#F5EBDD);border:1px solid var(--line);border-radius:calc(var(--radius) + 8px);overflow:hidden}
+.season__img{position:relative;min-height:320px;height:100%}
+.season__img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.season__body{padding:clamp(26px,3.6vw,46px) clamp(26px,3.6vw,46px) clamp(26px,3.6vw,46px) 0}
+.season h3{font-size:clamp(22px,2.8vw,30px);margin:.45em 0 .5em}
+.season p{font-size:14.5px;color:var(--ink-2)}
+.season .fine{margin-top:14px;font-size:12px;color:var(--muted)}
 
 /* ── 지점 ────────────────────────────────────────────── */
-.branches{display:grid;gap:22px}
+.branches{display:grid;gap:18px}
 .branch{
-  display:grid;grid-template-columns:.72fr 1.28fr;gap:0;
+  display:grid;grid-template-columns:auto 1fr auto;gap:clamp(16px,2.6vw,32px);align-items:center;
   background:var(--paper);border:1px solid var(--line);border-radius:calc(var(--radius) + 4px);
-  overflow:hidden;transition:box-shadow .3s,transform .3s var(--ease);
+  padding:clamp(20px,2.6vw,30px);transition:box-shadow .3s,transform .3s var(--ease),border-color .3s;
 }
-.branch:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
-.branch__img{position:relative;min-height:100%;background:var(--cream-2)}
-.branch__img img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
-.branch__flag{
-  position:absolute;left:14px;top:14px;padding:5px 11px;border-radius:999px;
-  background:rgba(250,247,242,.92);font-size:11px;font-weight:700;letter-spacing:.04em;color:var(--ink);
+.branch:hover{box-shadow:var(--shadow);transform:translateY(-2px);border-color:#DCCDB8}
+.branch__no{
+  width:52px;height:52px;border-radius:50%;flex:none;display:grid;place-items:center;
+  background:var(--ink);color:var(--cream);font-family:var(--serif);font-size:15px;
 }
-.branch__body{padding:clamp(20px,3vw,32px);display:flex;flex-direction:column;gap:14px}
-.branch__title{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
-.branch__title h3{font-size:clamp(20px,2.4vw,25px)}
-.branch__title .tag{font-size:11.5px;letter-spacing:.1em;color:var(--wood);font-weight:600}
+.branch__main{min-width:0}
+.branch__title{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.branch__title h3{font-size:clamp(19px,2.2vw,23px)}
+.branch__title .tag{font-size:11px;letter-spacing:.12em;color:var(--wood);font-weight:700}
+.branch__meta{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--muted)}
+.branch__meta b{color:var(--ink-2);font-weight:600;font-variant-numeric:tabular-nums}
+.branch__tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.branch__tags span{font-size:11.5px;padding:4px 9px;border-radius:8px;background:var(--cream-2);color:var(--ink-2)}
+.branch__actions{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+.branch__actions .btn{min-height:44px;padding:0 15px;font-size:13px}
 .status{
-  display:inline-flex;align-items:center;gap:7px;margin-left:auto;
-  padding:5px 11px;border-radius:999px;border:1px solid var(--line);
-  font-size:11.5px;font-weight:600;color:var(--ink-2);white-space:nowrap;
+  display:inline-flex;align-items:center;gap:7px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);
+  font-size:11.5px;font-weight:700;color:var(--ink-2);white-space:nowrap;
 }
 .status::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--muted);flex:none}
 .status[data-state="open"]{border-color:rgba(74,103,65,.35);color:var(--matcha);background:rgba(74,103,65,.07)}
@@ -305,51 +317,24 @@ section[id]{scroll-margin-top:76px}
 .status[data-state="break"]{border-color:rgba(107,79,53,.3);color:var(--wood);background:rgba(107,79,53,.06)}
 .status[data-state="break"]::before{background:var(--wood-soft)}
 .status[data-state="closed"]{color:var(--muted)}
-.branch__meta{display:grid;grid-template-columns:auto 1fr;gap:8px 14px;font-size:13.5px;align-items:start}
-.branch__meta dt{color:var(--muted);font-size:12.5px;padding-top:1px;letter-spacing:.04em}
-.branch__meta dd{margin:0;color:var(--ink-2)}
-.branch__meta dd b{font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
-.branch__tags{display:flex;flex-wrap:wrap;gap:6px}
-.branch__tags span{
-  font-size:11.5px;padding:5px 10px;border-radius:8px;background:var(--cream-2);color:var(--ink-2);
-}
-.branch__actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
-.branch__actions .btn{min-height:44px;padding:0 16px;font-size:13px}
 
-/* ── 이벤트·팁 ───────────────────────────────────────── */
-.event-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-.card{
-  background:var(--paper);border:1px solid var(--line);border-radius:calc(var(--radius) + 4px);
-  padding:clamp(22px,3vw,34px);
-}
-.card--event{background:linear-gradient(160deg,#FFFDF9,#F6EEE1);position:relative;overflow:hidden;display:flex;flex-direction:column}
-.card--event .card__cta{margin-top:auto;padding-top:22px}
-.card--event::after{
-  content:"散";position:absolute;right:-14px;bottom:-42px;font-family:var(--serif);
-  font-size:150px;color:var(--wood);opacity:.06;pointer-events:none;
-}
-.card h3{font-size:clamp(20px,2.4vw,24px);margin-bottom:.5em}
-.card p{font-size:14.5px;color:var(--ink-2)}
-.card .fine{margin-top:16px;font-size:12px;color:var(--muted)}
-.tips{display:grid;gap:0;margin-top:6px}
-.tips li{display:flex;gap:12px;padding:13px 0;border-bottom:1px dashed var(--line);font-size:14px;color:var(--ink-2)}
-.tips li:last-child{border-bottom:0;padding-bottom:0}
-.tips li b{flex:none;font-family:var(--serif);font-size:12px;color:var(--wood);letter-spacing:.1em;width:24px;padding-top:2px}
+/* ── 혜택 ────────────────────────────────────────────── */
+.perks{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.perk{background:var(--paper);border:1px solid var(--line);border-radius:calc(var(--radius) + 4px);padding:clamp(24px,3vw,34px);display:flex;flex-direction:column}
+.perk h3{font-size:clamp(19px,2.2vw,23px);margin-bottom:.45em}
+.perk p{font-size:14.5px;color:var(--ink-2)}
+.perk .fine{margin-top:12px;font-size:12px;color:var(--muted)}
+.perk__cta{margin-top:auto;padding-top:20px;display:flex;flex-wrap:wrap;gap:10px}
 
 /* ── 예약 밴드 ───────────────────────────────────────── */
-.band{
-  position:relative;background:var(--ink);color:var(--cream);border-radius:calc(var(--radius) + 10px);
-  padding:clamp(34px,5vw,60px);overflow:hidden;text-align:center;
-}
-.band::before{
-  content:"";position:absolute;inset:auto -10% -60% -10%;height:70%;
-  background:radial-gradient(50% 100% at 50% 100%,rgba(74,103,65,.35),transparent 70%);
-  pointer-events:none;
-}
+.band{position:relative;background:var(--ink);color:var(--cream);border-radius:calc(var(--radius) + 10px);padding:clamp(34px,5vw,62px);overflow:hidden;text-align:center}
+.band::before{content:"";position:absolute;inset:auto -10% -60% -10%;height:70%;
+  background:radial-gradient(50% 100% at 50% 100%,rgba(180,68,44,.35),transparent 70%);pointer-events:none}
+.band__logo{width:78px;height:78px;margin:0 auto 18px;border-radius:50%;background:#fff;box-shadow:0 18px 40px -22px rgba(0,0,0,.9)}
 .band__inner{position:relative}
-.band .eyebrow{color:#C7B79E}
-.band h2{font-size:clamp(25px,3.6vw,38px);margin:.5em 0 .35em;color:var(--cream)}
-.band p{color:rgba(250,247,242,.72);font-size:15px;max-width:34em;margin-inline:auto}
+.band .eyebrow{color:#D8C4A4}
+.band h2{font-size:clamp(24px,3.6vw,38px);margin:.45em 0 .4em;color:var(--cream);line-height:1.3}
+.band p{color:rgba(250,247,242,.74);font-size:15px;max-width:34em;margin-inline:auto}
 .band__actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:28px}
 .band__meta{margin-top:22px;font-size:12.5px;color:rgba(250,247,242,.5);letter-spacing:.02em}
 .band__meta span{display:inline-block;white-space:nowrap}
@@ -364,32 +349,22 @@ section[id]{scroll-margin-top:76px}
 .footer ul li b{display:block;font-weight:600;font-size:13px}
 .footer ul li span{color:var(--muted)}
 .footer__brand .logo{margin:0 0 14px}
-.footer__brand p{max-width:26em;color:var(--muted)}
-.footer__sns{display:flex;gap:10px;margin-top:18px}
-.footer__sns a{
-  display:inline-flex;align-items:center;gap:8px;padding:9px 15px;border-radius:999px;
-  border:1px solid rgba(34,32,30,.18);font-size:12.5px;font-weight:600;transition:background-color .25s;
-}
-.footer__sns a:hover{background:rgba(34,32,30,.06)}
-.footer__legal{
-  margin-top:clamp(30px,4vw,46px);padding-top:22px;border-top:1px solid rgba(34,32,30,.12);
-  display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between;
-  font-size:11.5px;color:var(--muted);line-height:1.9;
-}
+.footer__brand p{max-width:27em;color:var(--muted)}
+.footer__sns{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.footer__sns a{display:inline-flex;align-items:center;gap:8px;padding:9px 15px;border-radius:999px;border:1px solid rgba(27,26,24,.18);font-size:12.5px;font-weight:700;transition:background-color .25s}
+.footer__sns a:hover{background:rgba(27,26,24,.06)}
+.footer__legal{margin-top:clamp(30px,4vw,46px);padding-top:22px;border-top:1px solid rgba(27,26,24,.12);
+  display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between;font-size:11.5px;color:var(--muted);line-height:1.9}
 .footer__legal span{display:inline-block;margin-right:10px}
 
 /* ── 모바일 하단 바 ──────────────────────────────────── */
 .mobilebar{
   display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:70;
-  background:rgba(34,32,30,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
-  border-radius:999px;padding:7px;gap:6px;
-  box-shadow:0 18px 40px -18px rgba(34,32,30,.8);
+  background:rgba(27,26,24,.95);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  border-radius:999px;padding:7px;gap:6px;box-shadow:0 18px 40px -18px rgba(27,26,24,.8);
 }
-.mobilebar a{
-  flex:1;display:flex;align-items:center;justify-content:center;gap:6px;
-  color:rgba(250,247,242,.85);font-size:13px;font-weight:600;padding:10px 4px;border-radius:999px;
-}
-.mobilebar a.is-primary{background:var(--cream);color:var(--ink)}
+.mobilebar a{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;color:rgba(250,247,242,.86);font-size:13px;font-weight:700;padding:10px 4px;border-radius:999px}
+.mobilebar a.is-primary{background:#B4442C;color:#FFF6F1}
 .mobilebar svg{width:15px;height:15px;flex:none}
 
 /* ── 등장 효과 ───────────────────────────────────────── */
@@ -407,30 +382,36 @@ section[id]{scroll-margin-top:76px}
   .nav{display:none}
   .nav-toggle{display:grid}
   .header__tel{display:none}
-  .hero__grid{grid-template-columns:1fr;gap:30px}
-  .hero__media{order:-1}
-  .hero__media img{aspect-ratio:4/3}
-  .hero__media figure{border-radius:140px 140px 20px 20px}
-  .hero__seal{width:88px;height:88px;right:12px;bottom:-12px}
-  .hero__seal strong{font-size:22px}
+  .reasons{grid-template-columns:1fr}
   .menu-grid{grid-template-columns:1fr}
-  .menu-visual{position:static;display:grid;grid-template-columns:1fr;gap:0}
+  .menu-visual{position:static}
   .menu-visual img{aspect-ratio:16/10}
-  .branch{grid-template-columns:1fr}
-  .branch__img img{position:static;height:auto;aspect-ratio:16/9}
-  .branch__img{min-height:0}
-  .event-grid{grid-template-columns:1fr}
+  .pick__panel{grid-template-columns:1fr}
+  .pick__img{min-height:260px}
+  .pick__img img{position:static;width:100%;height:auto;aspect-ratio:16/11}
+  .season{grid-template-columns:1fr}
+  .season__img{min-height:240px}
+  .season__img img{position:static;width:100%;height:auto;aspect-ratio:16/10}
+  .season__body{padding:0 clamp(24px,4vw,34px) clamp(26px,4vw,34px)}
+  .branch{grid-template-columns:auto 1fr}
+  .branch__actions{grid-column:1/-1;justify-content:flex-start}
+  .perks{grid-template-columns:1fr}
   .footer__grid{grid-template-columns:1fr 1fr}
   .footer__brand{grid-column:1/-1}
 }
 @media (max-width:720px){
-  .wrap{width:min(100% - 32px,var(--maxw))}
-  .hero{padding-top:18px}
-  .hero h1{font-size:clamp(31px,8.6vw,40px)}
+  .wrap,.hero__inner{width:min(100% - 32px,var(--maxw))}
+  .header__inner{height:64px;gap:12px}
+  .logo__img{width:40px;height:40px}
+  .logo__text strong{font-size:16px}
+  .logo__text span{font-size:9px}
+  .header__cta .btn{min-height:42px;padding:0 16px;font-size:13px}
+  .hero{min-height:88svh}
+  .hero__bg img{object-position:62% 50%}
+  .hero h1{font-size:clamp(30px,8.4vw,40px);max-width:11em}
   .hero__actions .btn{flex:1 1 100%}
-  .pick__panel{grid-template-columns:1fr;padding:16px;gap:18px}
-  .pick__body{padding:0 4px 6px}
-  .pick__img img{aspect-ratio:16/11}
+  .hero__trust{gap:8px 16px;font-size:12px}
+  .livestrip__right{margin-left:0;width:100%;padding-top:2px}
   .stats__grid{grid-template-columns:1fr 1fr}
   .stat{border-left:0;border-top:1px solid var(--line);padding:20px 14px}
   .stat:nth-child(-n+2){border-top:0}
@@ -439,17 +420,18 @@ section[id]{scroll-margin-top:76px}
   .segmented{flex-wrap:nowrap;white-space:nowrap}
   .segmented button{padding:10px 15px;font-size:13.5px}
   .menu-bar{align-items:flex-start;flex-direction:column;gap:8px}
-  .mi{grid-template-columns:1fr auto;gap:12px;padding:16px 0}
+  .mi{grid-template-columns:1fr auto;gap:12px;padding:15px 0}
   .mi h4{font-size:16px}
   .price{font-size:14px;min-width:76px}
+  .branch{grid-template-columns:1fr;gap:14px}
+  .branch__no{width:44px;height:44px;font-size:13px}
   .branch__actions .btn{flex:1 1 calc(50% - 8px)}
-  .status{margin-left:0}
   .band__actions{flex-direction:column}
   .band__actions .btn{width:100%}
   .band__meta span{display:block}
   .band__meta span + span::before{content:none}
   .mobilebar{display:flex}
-  body{padding-bottom:76px}
+  body{padding-bottom:78px}
   .footer__grid{grid-template-columns:1fr}
   .footer__legal{flex-direction:column;gap:4px}
   .tabs{gap:2px}
@@ -457,19 +439,16 @@ section[id]{scroll-margin-top:76px}
 }
 
 /* ── 모바일 내비 드로어 ──────────────────────────────── */
-.drawer{
-  position:fixed;inset:0;z-index:80;background:rgba(34,32,30,.35);opacity:0;pointer-events:none;
-  transition:opacity .3s;
-}
+.drawer{position:fixed;inset:0;z-index:80;background:rgba(27,26,24,.4);opacity:0;pointer-events:none;transition:opacity .3s}
 .drawer.is-open{opacity:1;pointer-events:auto}
 .drawer__panel{
   position:absolute;right:0;top:0;bottom:0;width:min(84vw,340px);background:var(--cream);
-  padding:24px;transform:translateX(100%);transition:transform .35s var(--ease);
-  display:flex;flex-direction:column;gap:6px;
+  padding:22px;transform:translateX(100%);transition:transform .35s var(--ease);
+  display:flex;flex-direction:column;gap:4px;color:var(--ink);
 }
 .drawer.is-open .drawer__panel{transform:none}
 .drawer__panel a{padding:15px 4px;border-bottom:1px solid var(--line);font-family:var(--serif);font-size:17px}
-.drawer__panel .btn{margin-top:18px}
+.drawer__panel .btn{margin-top:16px;font-family:var(--sans);font-size:14px;border-bottom:0}
 .drawer__close{align-self:flex-end;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:18px;margin-bottom:8px}
 
 .noscript{background:var(--cream-2);border:1px solid var(--line);border-radius:14px;padding:16px;font-size:13.5px;margin-bottom:20px}
@@ -481,18 +460,18 @@ section[id]{scroll-margin-top:76px}
 <header class="header" id="header">
   <div class="wrap header__inner">
     <a class="logo" href="#top" aria-label="동경산책 홈">
-      <span class="logo__mark" aria-hidden="true">東</span>
+      <img class="logo__img" src="images/logo.png" alt="동경산책 공식 로고" width="46" height="46">
       <span class="logo__text"><strong>동경산책</strong><span>憧憬散策</span></span>
     </a>
     <nav class="nav" aria-label="주요 메뉴">
+      <a href="#reasons">동경산책 이야기</a>
       <a href="#recommend">오늘의 한 상</a>
       <a href="#menu">메뉴</a>
       <a href="#branches">지점 안내</a>
-      <a href="#event">이벤트</a>
     </nav>
     <div class="header__cta">
       <a class="header__tel" href="tel:050713886066">0507-1388-6066</a>
-      <a class="btn btn--primary btn--sm" href="#reserve">예약하기</a>
+      <a class="btn btn--primary btn--sm" href="#reserve">지금 예약</a>
       <button class="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="drawer">
         <span aria-hidden="true"></span>
       </button>
@@ -503,12 +482,13 @@ section[id]{scroll-margin-top:76px}
 <div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="메뉴">
   <div class="drawer__panel">
     <button class="drawer__close" type="button" aria-label="메뉴 닫기">✕</button>
+    <a href="#reasons">동경산책 이야기</a>
     <a href="#recommend">오늘의 한 상</a>
     <a href="#menu">시그니처 메뉴</a>
     <a href="#branches">지점 안내</a>
-    <a href="#event">이벤트 · 방문 팁</a>
-    <a href="#reserve">예약하기</a>
-    <a class="btn btn--wood" href="https://www.instagram.com/dongkyungsancheck/" target="_blank" rel="noopener">인스타그램 보기</a>
+    <a href="#perks">예약·혜택</a>
+    <a class="btn btn--accent" href="#reserve">지금 예약하기</a>
+    <a class="btn btn--ghost" href="https://www.instagram.com/d.k.sancheck/" target="_blank" rel="noopener">인스타그램 보기</a>
   </div>
 </div>
 
@@ -516,49 +496,86 @@ section[id]{scroll-margin-top:76px}
 
 <!-- ───────────────── 히어로 ───────────────── -->
 <section class="hero">
-  <div class="wrap hero__grid">
-    <div class="hero__copy">
-      <span class="eyebrow">일본 가정식 · 憧憬散策</span>
-      <h1>도심 속 작은 일본,<br><em>따뜻한 한 상</em></h1>
-      <p class="hero__lead">
-        보글보글 끓는 스키야키, 생연어를 말아낸 롤, 정갈한 덮밥.
-        송리단길·샤로수길·성신여대 — 서울 세 곳에서 같은 온도로 차려냅니다.
-      </p>
-      <div class="hero__meta">
-        <span class="chip chip--dot">매일 11:30 – 21:00</span>
-        <span class="chip">브레이크타임 15:00 – 17:00</span>
-        <span class="chip">1인 한 상 정식</span>
-      </div>
-      <div class="hero__actions">
-        <a class="btn btn--primary" href="#branches">가까운 지점 보기</a>
-        <a class="btn btn--ghost" href="#reserve">예약하기</a>
-      </div>
-      <p class="hero__note">석촌호수점은 캐치테이블 예약 · 서울대입구점·성신여대점은 전화 예약</p>
+  <div class="hero__bg">
+    <img src="images/hero.jpg" alt="스키야키 나베와 사케롤, 달걀 노른자와 밥이 차려진 동경산책의 한 상" width="1400" height="1185" fetchpriority="high">
+  </div>
+  <div class="hero__scrim"></div>
+  <div class="hero__inner">
+    <span class="hero__badge">🏆 카카오맵 초밥맛집 1위 · 2위 — 두 매장</span>
+    <h1>카카오맵 초밥맛집<br><em>1위와 2위</em>가<br>같은 이름입니다</h1>
+    <p class="hero__lead">
+      성신여대 골목에서 시작한 일본 가정식. 생연어를 말아낸 사케롤,
+      자작하게 끓는 스키야키, 계절마다 한 접시씩 바뀌는 제철 메뉴까지 —
+      세 지점이 같은 온도로 차려냅니다.
+    </p>
+    <div class="hero__actions">
+      <a class="btn btn--accent" href="#reserve">오늘 예약하기</a>
+      <a class="btn btn--light" href="#recommend">뭐가 맛있는지 보기</a>
     </div>
-    <div class="hero__media">
-      <figure>
-        <img src="img/hero.jpg" alt="스키야키 나베와 사케롤, 미소시루와 반찬이 차려진 동경산책의 한 상" width="1000" height="1250" fetchpriority="high">
-      </figure>
-      <div class="hero__seal" aria-hidden="true">
-        <strong>2017</strong>
-        <span>SINCE</span>
-      </div>
+    <p class="hero__note">석촌호수점은 캐치테이블로 30초, 나머지 두 지점은 전화 한 통이면 끝납니다.</p>
+    <div class="hero__trust">
+      <span><b>네이버 방문자 리뷰 7,300+</b></span>
+      <span>매일 <b>11:30 – 21:00</b></span>
+      <span>2017년부터 <b>3개 지점 직영</b></span>
     </div>
   </div>
 </section>
 
-<!-- ───────────────── 숫자 ───────────────── -->
-<div class="stats">
-  <div class="wrap stats__grid">
-    <div class="stat"><b>2017</b><span>성신여대 1호점 오픈</span></div>
-    <div class="stat"><b>3</b><span>서울 세 곳의 지점</span></div>
-    <div class="stat"><b>12,000원~</b><span>1인 정식 시작가</span></div>
-    <div class="stat"><b>7,300+</b><span>네이버 방문자 리뷰 (2026.10)</span></div>
+<!-- ───────────────── 실시간 영업 상태 ───────────────── -->
+<div class="livestrip">
+  <div class="wrap livestrip__inner">
+    <span class="livestrip__label">지금</span>
+    <a href="#branches"><span class="dot" data-status data-open="11:30" data-close="21:00" data-break="15:00-17:00" data-break-weekend="15:40-17:00"></span>석촌호수점 <b data-label>확인 중</b></a>
+    <a href="#branches"><span class="dot" data-status data-open="11:30" data-close="21:00" data-break="15:00-17:00"></span>서울대입구점 <b data-label>확인 중</b></a>
+    <a href="#branches"><span class="dot" data-status data-open="11:30" data-close="21:00" data-break="15:00-17:00"></span>성신여대점 <b data-label>확인 중</b></a>
+    <span class="livestrip__right">
+      <a href="tel:050713886066">석촌 0507-1388-6066</a>
+      <a href="tel:050713430666">서울대입구 0507-1343-0666</a>
+      <a href="tel:050713032666">성신여대 0507-1303-2666</a>
+    </span>
   </div>
 </div>
 
+<!-- ───────────────── 숫자 ───────────────── -->
+<div class="stats">
+  <div class="wrap stats__grid">
+    <div class="stat"><b>1·2<span>위</span></b><span>카카오맵 초밥맛집 순위</span></div>
+    <div class="stat"><b>7,300<span>+</span></b><span>네이버 방문자 리뷰 (2026.10)</span></div>
+    <div class="stat"><b>2017</b><span>성신여대 1호점 오픈</span></div>
+    <div class="stat"><b>3<span>곳</span></b><span>송리단길 · 샤로수길 · 성신여대</span></div>
+  </div>
+</div>
+
+<!-- ───────────────── 이유 ───────────────── -->
+<section class="section section--tight" id="reasons">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Why Donggyeong</span>
+      <h2>“줄 서서 먹더라”는 말,<br>세 번을 들어야 갑니다</h2>
+      <p>동경산책을 찾아주신 분들이 남긴 숫자와, 그 숫자를 만든 이유 세 가지.</p>
+    </div>
+    <div class="reasons">
+      <article class="reason reveal">
+        <b>01</b>
+        <h3>1위와 2위는 우연이 아닙니다</h3>
+        <p>카카오맵 초밥맛집 순위에 동경산책 두 매장이 나란히 올랐습니다. 같은 주방 레시피로 세 곳을 직영하기에, 어느 문을 열어도 같은 맛이 나옵니다.</p>
+      </article>
+      <article class="reason reveal">
+        <b>02</b>
+        <h3>점심 12,000원부터, 한 상은 제대로</h3>
+        <p>대표 정식은 밥·된장국·반찬·샐러드까지 한 트레이에. 혼자 와도 부담 없고, 둘이 와도 나눠 먹기 좋게 차려냅니다.</p>
+      </article>
+      <article class="reason reveal">
+        <b>03</b>
+        <h3>계절마다 바뀌는 한 접시</h3>
+        <p>방어가 오르는 겨울엔 방어롤·방어소바, 여름엔 시원한 면. 단골이 “이번 시즌 뭐 나와요?” 하고 묻는 집으로 만들고 있습니다.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
 <!-- ───────────────── 상황별 추천 ───────────────── -->
-<section class="section" id="recommend">
+<section class="section section--tight" id="recommend">
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="eyebrow">Today’s Table</span>
@@ -577,19 +594,19 @@ section[id]{scroll-margin-top:76px}
     <div class="pick">
       <!-- 💑 커플 -->
       <article class="pick__panel is-active" id="pick-date" role="tabpanel" aria-labelledby="tab-date">
-        <div class="pick__img"><img src="img/dish-nabe.jpg" alt="스키야키 나베정식 한 상" width="1000" height="800" loading="lazy"></div>
+        <div class="pick__img"><img src="images/dish-roll.jpg" alt="검은 접시에 담긴 사케롤과 마제루롤, 미소시루와 반찬" width="1200" height="900" loading="lazy"></div>
         <div class="pick__body">
           <p class="pick__kicker">for two · 2인</p>
-          <h3>천천히 끓여 먹는 저녁</h3>
-          <p>보글보글 끓는 스키야키와 생연어 롤을 나란히. 2인 테이블과 창가 자리가 있어 대화하기 좋습니다.</p>
+          <h3>말이 느려지는 저녁,<br>롤 한 줄 옆에 나베 하나</h3>
+          <p>생연어 사케롤과 마제루롤을 나란히, 가운데는 보글보글 스키야키. 2인 테이블과 창가 자리가 있어 대화하기 좋습니다.</p>
           <ul class="pick__list">
             <li>2인 세트 — 스키야키 나베정식 · 마제루롤 정식 · 난반 치킨 가라아게 · 자몽 사이다</li>
             <li>한 잔 — 오렌지를 띄운 동경 칵테일</li>
-            <li>마무리 — 사이드로 동경 멘보샤</li>
+            <li>마무리 — 동경 멘보샤 한 접시</li>
           </ul>
           <p class="pick__price">2인 세트 <strong>3만 원대 중반</strong> · 동경 칵테일 6,000원 <span class="sub">(지점·시간대에 따라 다름)</span></p>
           <div class="pick__actions">
-            <a class="btn btn--wood btn--sm" href="https://www.catchtable.net/shop/donggyeong_seogchon" target="_blank" rel="noopener">석촌호수점 예약</a>
+            <a class="btn btn--accent btn--sm" href="https://www.catchtable.net/shop/donggyeong_seogchon" target="_blank" rel="noopener">석촌호수점 예약</a>
             <a class="btn btn--ghost btn--sm" href="#branches">지점 보기</a>
           </div>
         </div>
@@ -597,17 +614,17 @@ section[id]{scroll-margin-top:76px}
 
       <!-- 🍱 혼밥 -->
       <article class="pick__panel" id="pick-solo" role="tabpanel" aria-labelledby="tab-solo">
-        <div class="pick__img"><img src="img/dish-tendon.jpg" alt="에비텐사케동 정식" width="1000" height="667" loading="lazy"></div>
+        <div class="pick__img"><img src="images/dish-don.jpg" alt="생연어와 아보카도가 올라간 아보연어동 정식" width="1200" height="900" loading="lazy"></div>
         <div class="pick__body">
           <p class="pick__kicker">for one · 1인</p>
-          <h3>혼자여도, 제대로 한 상</h3>
-          <p>1인 정식으로 차려내니 양도 부담도 딱 맞습니다. 성신여대점엔 창가 혼밥석, 서울대입구점은 조용한 2층 자리가 있습니다.</p>
+          <h3>혼자여도, 한 상은<br>접시째 제대로</h3>
+          <p>아보카도와 생연어를 수북이 올린 덮밥에 미소시루와 반찬까지. 1인 정식이라 양도 부담도 딱 맞습니다. 성신여대점엔 창가 혼밥석이 있습니다.</p>
           <ul class="pick__list">
-            <li>따뜻하게 — 스키야키 나베정식 <span class="price-inline">12,000원~</span></li>
-            <li>든든하게 — 에비텐사케동 정식 · 마제루롤 정식</li>
+            <li>따뜻하게 — 스키야키 나베정식 <span class="sub">12,000원~</span></li>
+            <li>든든하게 — 아보연어동 정식 · 에비텐사케동 정식</li>
             <li>가볍게 — 연어메밀소바 정식 <span class="sub">(점심 한정)</span></li>
           </ul>
-          <p class="pick__price">1인 정식 <strong>12,000 – 19,000원대</strong> <span class="sub">(지점별 상이)</span></p>
+          <p class="pick__price">1인 정식 <strong>12,000 – 21,000원</strong> <span class="sub">(지점별 상이)</span></p>
           <div class="pick__actions">
             <a class="btn btn--wood btn--sm" href="#menu">메뉴 전체 보기</a>
             <a class="btn btn--ghost btn--sm" href="#branches">지점 보기</a>
@@ -617,11 +634,11 @@ section[id]{scroll-margin-top:76px}
 
       <!-- 🥂 모임 -->
       <article class="pick__panel" id="pick-group" role="tabpanel" aria-labelledby="tab-group">
-        <div class="pick__img"><img src="img/dish-cocktail.jpg" alt="동경 칵테일" width="800" height="1000" loading="lazy"></div>
+        <div class="pick__img"><img src="images/dish-feast.jpg" alt="롤과 나베, 텐동, 사이드와 음료가 한 상에 가득 차려진 모습" width="1200" height="900" loading="lazy"></div>
         <div class="pick__body">
-          <p class="pick__kicker">for friends · 2~4인</p>
-          <h3>여럿이어도 넉넉하게</h3>
-          <p>2인·4인 세트에 사이드를 더하면 여럿이 나눠 먹기 좋습니다. 단체석은 최대 12명까지 받습니다.</p>
+          <p class="pick__kicker">for friends · 2~12인</p>
+          <h3>여럿이면,<br>상이 가득 차야 하니까</h3>
+          <p>2인·4인 세트에 사이드를 더하면 나눠 먹기 좋습니다. 단체석은 최대 12명까지 받습니다. 회식·생일 모임은 전화로 미리 말씀해 주세요.</p>
           <ul class="pick__list">
             <li>세트 — 2인 스키야키 세트 / 2인 롤 세트 / 4인 세트</li>
             <li>사이드 — 난반 치킨 가라아게 · 동경 멘보샤</li>
@@ -643,7 +660,7 @@ section[id]{scroll-margin-top:76px}
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="eyebrow">Signature Menu</span>
-      <h2>시그니처 메뉴</h2>
+      <h2>사케롤 하나로 반하고,<br>스키야키 하나로 다녀갑니다</h2>
       <p>정갈한 한 상으로 차려내는 일본 가정식. 아래에서 지점을 고르면 그 지점의 가격으로 바뀝니다.</p>
     </div>
 
@@ -661,9 +678,9 @@ section[id]{scroll-margin-top:76px}
     <div class="menu-grid">
       <div class="menu-visual reveal">
         <figure>
-          <img id="menuPhoto" src="img/hero.jpg" alt="동경산책의 한 상" width="1000" height="1250" loading="lazy">
+          <img id="menuPhoto" src="images/dish-nabe.jpg" alt="동경산책 스키야키 나베정식" width="1200" height="900" loading="lazy">
         </figure>
-        <figcaption><b id="menuPhotoJp">憧憬八景膳</b><span id="menuPhotoCap">한 상에 담은 동경산책의 대표 메뉴</span></figcaption>
+        <figcaption><b id="menuPhotoJp">すき焼き</b><span id="menuPhotoCap">달걀 노른자에 적셔 먹는 스키야키 나베정식</span></figcaption>
       </div>
 
       <div class="reveal">
@@ -680,6 +697,7 @@ section[id]{scroll-margin-top:76px}
             <div>
               <div class="mi__top"><h4>동경팔경한상 <span class="jp">연어</span></h4><span class="badge badge--signature">대표</span></div>
               <p class="mi__desc">스키야키와 롤, 덮밥을 한 상에. 동경산책의 인기 메뉴를 모은 대표 한상.</p>
+              <p class="mi__hook">“처음 왔다면 이걸 드세요” — 한 상에 여덟 가지</p>
             </div>
             <span class="price" data-sok="18,500원" data-snu="런치 18,500원&#10;디너 19,500원" data-ssh="18,500원">18,500원</span>
           </li>
@@ -712,6 +730,7 @@ section[id]{scroll-margin-top:76px}
             <div>
               <div class="mi__top"><h4>사케롤 정식 <span class="jp">サーモンロール</span></h4><span class="badge badge--signature">대표</span></div>
               <p class="mi__desc">생연어와 크림치즈, 새우튀김을 말아낸 시그니처 롤 정식.</p>
+              <p class="mi__hook">생연어 · 크림치즈 · 새우튀김, 이 조합은 반칙입니다</p>
             </div>
             <span class="price" data-sok="15,500원" data-snu="런치 15,000원&#10;디너 16,500원" data-ssh="15,000원">15,500원</span>
           </li>
@@ -744,6 +763,7 @@ section[id]{scroll-margin-top:76px}
             <div>
               <div class="mi__top"><h4>스키야키 나베정식 <span class="jp">すき焼き鍋定食</span></h4><span class="badge badge--signature">대표</span></div>
               <p class="mi__desc">쇠고기와 채소를 자작하게 끓여낸 일본식 전골, 밥과 반찬을 함께.</p>
+              <p class="mi__hook">달걀 노른자에 적셔 먹는 첫 숟갈이 전부입니다</p>
             </div>
             <span class="price" data-sok="13,500원" data-snu="런치 13,500원&#10;디너 15,000원" data-ssh="12,000원">13,500원</span>
           </li>
@@ -763,8 +783,9 @@ section[id]{scroll-margin-top:76px}
           </li>
           <li class="mi">
             <div>
-              <div class="mi__top"><h4>아보연어동 정식 <span class="jp">アボカドサーモン丼</span></h4></div>
+              <div class="mi__top"><h4>아보연어동 정식 <span class="jp">アボカドサーモン丼</span></h4><span class="badge badge--hot">인기</span></div>
               <p class="mi__desc">생연어와 아보카도, 크리미한 소스를 올린 덮밥 정식.</p>
+              <p class="mi__hook">사진 한 장이면 주문하게 되는 그 덮밥</p>
             </div>
             <span class="price" data-sok="21,000원" data-snu="런치 17,000원&#10;디너 18,500원" data-ssh="18,500원">21,000원</span>
           </li>
@@ -840,144 +861,139 @@ section[id]{scroll-margin-top:76px}
   </div>
 </section>
 
+<!-- ───────────────── 시즌 한정 ───────────────── -->
+<section class="section section--tight" id="season">
+  <div class="wrap">
+    <div class="season reveal">
+      <div class="season__img"><img src="images/dish-yellowtail.jpg" alt="방어와 연어가 올라간 제철 덮밥" width="1200" height="900" loading="lazy"></div>
+      <div class="season__body">
+        <span class="eyebrow">Season Only</span>
+        <h3>겨울이면 돌아오는<br>방어 한 접시</h3>
+        <p>지난 시즌 석촌호수점에서 <b>방어연어덮밥 · 방어롤 · 방어소바 · 방어마끼</b>를 2월까지 선보였습니다. 제철 회가 들어오는 날이면 단골들이 먼저 알아보고 오는 메뉴입니다.</p>
+        <p class="fine">이번 시즌 운영 여부와 가격은 지점으로 문의해 주세요. 재료 소진 시 조기 종료될 수 있습니다.</p>
+        <div class="pick__actions">
+          <a class="btn btn--wood btn--sm" href="tel:050713886066">석촌호수점에 물어보기</a>
+          <a class="btn btn--ghost btn--sm" href="#branches">지점별 전화</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ───────────────── 지점 ───────────────── -->
 <section class="section section--tight" id="branches">
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="eyebrow">Branches</span>
       <h2>가까운 동경산책</h2>
-      <p>세 지점 모두 매일 11:30에 문을 엽니다. 브레이크타임 15:00–17:00, 라스트오더 20:20.</p>
+      <p>세 지점 모두 매일 11:30에 문을 엽니다. 브레이크타임 평일 15:00–17:00 · 주말 15:40–17:00, 라스트오더 20:20.</p>
     </div>
 
     <div class="branches">
 
       <!-- 석촌호수점 -->
       <article class="branch reveal">
-        <div class="branch__img">
-          <img src="img/branch1.jpg" alt="동경산책 석촌호수점 내부" width="1100" height="733" loading="lazy">
-          <span class="branch__flag">송리단길</span>
-        </div>
-        <div class="branch__body">
+        <span class="branch__no" aria-hidden="true">01</span>
+        <div class="branch__main">
           <div class="branch__title">
             <h3>석촌호수점</h3>
-            <span class="tag">SEOUL · SONGPA</span>
-            <span class="status" data-status data-open="11:30" data-close="21:00" data-break="15:00-17:00" data-break-weekend="15:30-17:00">매일 11:30 – 21:00</span>
+            <span class="tag">송리단길</span>
+            <span class="status" data-status data-open="11:30" data-close="21:00" data-break="15:00-17:00" data-break-weekend="15:40-17:00">매일 11:30 – 21:00</span>
           </div>
-          <dl class="branch__meta">
-            <dt>주소</dt><dd>서울 송파구 백제고분로45길 15 1층 102호<br><span class="sub">송파나루역 1번 출구 도보 5분</span></dd>
-            <dt>영업</dt><dd>매일 <b>11:30 – 21:00</b></dd>
-            <dt>브레이크</dt><dd>평일 <b>15:00 – 17:00</b> · 주말 <b>15:30 – 17:00</b></dd>
-            <dt>라스트오더</dt><dd><b>20:20</b></dd>
-            <dt>전화</dt><dd><a href="tel:050713886066">0507-1388-6066</a> <span class="sub">(02-421-6066)</span></dd>
-          </dl>
+          <div class="branch__meta">
+            <span>서울 송파구 백제고분로45길 15 1층 102호</span>
+            <span>송파나루역 1번 출구 도보 5분</span>
+            <span><b>0507-1388-6066</b></span>
+          </div>
           <div class="branch__tags">
-            <span>데이트 코스 추천</span><span>2인 · 4인 테이블</span><span>단체석 최대 12명</span><span>주차: 송파여성문화회관 공영주차장</span>
+            <span>캐치테이블 예약</span><span>2인 · 4인 테이블</span><span>단체석 최대 12명</span><span>주차: 송파여성문화회관</span>
           </div>
-          <div class="branch__actions">
-            <a class="btn btn--wood btn--sm" href="https://www.catchtable.net/shop/donggyeong_seogchon" target="_blank" rel="noopener">캐치테이블 예약</a>
-            <a class="btn btn--ghost btn--sm" href="tel:050713886066">전화 걸기</a>
-            <a class="btn btn--ghost btn--sm" href="https://map.naver.com/p/search/%EB%8F%99%EA%B2%BD%EC%82%B0%EC%B1%85%20%EC%84%9D%EC%B4%8C%ED%98%B8%EC%88%98%EC%A0%90" target="_blank" rel="noopener">네이버지도</a>
-            <a class="btn btn--ghost btn--sm" href="https://map.kakao.com/link/search/%EB%8F%99%EA%B2%BD%EC%82%B0%EC%B1%85%20%EC%84%9D%EC%B4%8C%ED%98%B8%EC%88%98%EC%A0%90" target="_blank" rel="noopener">카카오맵</a>
-          </div>
+        </div>
+        <div class="branch__actions">
+          <a class="btn btn--accent btn--sm" href="https://www.catchtable.net/shop/donggyeong_seogchon" target="_blank" rel="noopener">예약하기</a>
+          <a class="btn btn--ghost btn--sm" href="tel:050713886066">전화</a>
+          <a class="btn btn--ghost btn--sm" href="https://map.kakao.com/link/search/%EB%8F%99%EA%B2%BD%EC%82%B0%EC%B1%85%20%EC%84%9D%EC%B4%8C%ED%98%B8%EC%88%98%EC%A0%90" target="_blank" rel="noopener">카카오맵</a>
+          <a class="btn btn--ghost btn--sm" href="https://map.naver.com/p/search/%EB%8F%99%EA%B2%BD%EC%82%B0%EC%B1%85%20%EC%84%9D%EC%B4%8C%ED%98%B8%EC%88%98%EC%A0%90" target="_blank" rel="noopener">네이버지도</a>
         </div>
       </article>
 
       <!-- 서울대입구점 -->
       <article class="branch reveal">
-        <div class="branch__img">
-          <img src="img/branch2.jpg" alt="동경산책 서울대입구점 내부" width="1100" height="733" loading="lazy">
-          <span class="branch__flag">샤로수길</span>
-        </div>
-        <div class="branch__body">
+        <span class="branch__no" aria-hidden="true">02</span>
+        <div class="branch__main">
           <div class="branch__title">
             <h3>서울대입구점</h3>
-            <span class="tag">SEOUL · GWANAK</span>
+            <span class="tag">샤로수길</span>
             <span class="status" data-status data-open="11:30" data-close="21:00" data-break="15:00-17:00">매일 11:30 – 21:00</span>
           </div>
-          <dl class="branch__meta">
-            <dt>주소</dt><dd>서울 관악구 관악로14길 30 2층<br><span class="sub">서울대입구역 1·2번 출구 도보 5~7분</span></dd>
-            <dt>영업</dt><dd>매일 <b>11:30 – 21:00</b></dd>
-            <dt>브레이크</dt><dd><b>15:00 – 17:00</b></dd>
-            <dt>라스트오더</dt><dd><b>14:20 / 20:20</b></dd>
-            <dt>전화</dt><dd><a href="tel:050713430666">0507-1343-0666</a></dd>
-          </dl>
+          <div class="branch__meta">
+            <span>서울 관악구 관악로14길 30 2층</span>
+            <span>서울대입구역 1·2번 출구 도보 5~7분</span>
+            <span><b>0507-1343-0666</b></span>
+          </div>
           <div class="branch__tags">
             <span>아늑한 2층</span><span>혼밥 · 가성비 데이트</span><span>단체 이용 가능</span><span>주차 불가</span>
           </div>
-          <div class="branch__actions">
-            <a class="btn btn--wood btn--sm" href="tel:050713430666">전화 예약</a>
-            <a class="btn btn--ghost btn--sm" href="https://map.naver.com/p/search/%EB%8F%99%EA%B2%BD%EC%82%B0%EC%B1%85%20%EC%84%9C%EC%9A%B8%EB%8C%80%EC%9E%85%EA%B5%AC%EC%A0%90" target="_blank" rel="noopener">네이버지도</a>
-            <a class="btn btn--ghost btn--sm" href="https://map.kakao.com/link/search/%EB%8F%99%EA%B2%BD%EC%82%B0%EC%B1%85%20%EC%84%9C%EC%9A%B8%EB%8C%80%EC%9E%85%EA%B5%AC%EC%A0%90" target="_blank" rel="noopener">카카오맵</a>
-          </div>
+        </div>
+        <div class="branch__actions">
+          <a class="btn btn--accent btn--sm" href="tel:050713430666">전화 예약</a>
+          <a class="btn btn--ghost btn--sm" href="https://map.kakao.com/link/search/%EB%8F%99%EA%B2%BD%EC%82%B0%EC%B1%85%20%EC%84%9C%EC%9A%B8%EB%8C%80%EC%9E%85%EA%B5%AC%EC%A0%90" target="_blank" rel="noopener">카카오맵</a>
+          <a class="btn btn--ghost btn--sm" href="https://map.naver.com/p/search/%EB%8F%99%EA%B2%BD%EC%82%B0%EC%B1%85%20%EC%84%9C%EC%9A%B8%EB%8C%80%EC%9E%85%EA%B5%AC%EC%A0%90" target="_blank" rel="noopener">네이버지도</a>
         </div>
       </article>
 
       <!-- 성신여대점 -->
       <article class="branch reveal">
-        <div class="branch__img">
-          <img src="img/branch3.jpg" alt="동경산책 성신여대점 내부" width="1100" height="733" loading="lazy">
-          <span class="branch__flag">본점 · 2017</span>
-        </div>
-        <div class="branch__body">
+        <span class="branch__no" aria-hidden="true">03</span>
+        <div class="branch__main">
           <div class="branch__title">
             <h3>성신여대점 <span class="jp">본점</span></h3>
-            <span class="tag">SEOUL · SEONGBUK</span>
+            <span class="tag">2017 · 1호점</span>
             <span class="status" data-status data-open="11:30" data-close="21:00" data-break="15:00-17:00">매일 11:30 – 21:00</span>
           </div>
-          <dl class="branch__meta">
-            <dt>주소</dt><dd>서울 성북구 보문로34길 45 1층<br><span class="sub">성신여대입구역 2번 출구 도보 5분</span></dd>
-            <dt>영업</dt><dd>매일 <b>11:30 – 21:00</b></dd>
-            <dt>브레이크</dt><dd><b>15:00 – 17:00</b></dd>
-            <dt>라스트오더</dt><dd><b>20:20</b></dd>
-            <dt>전화</dt><dd><a href="tel:050713032666">0507-1303-2666</a></dd>
-          </dl>
+          <div class="branch__meta">
+            <span>서울 성북구 보문로34길 45 1층</span>
+            <span>성신여대입구역 2번 출구 도보 5분</span>
+            <span><b>0507-1303-2666</b></span>
+          </div>
           <div class="branch__tags">
             <span>2017년 오픈 1호점</span><span>창가 혼밥석</span><span>2~4인 테이블</span><span>행거 비치</span>
           </div>
-          <div class="branch__actions">
-            <a class="btn btn--wood btn--sm" href="tel:050713032666">전화 예약</a>
-            <a class="btn btn--ghost btn--sm" href="https://map.naver.com/p/search/%EB%8F%99%EA%B2%BD%EC%82%B0%EC%B1%85%20%EC%84%B1%EC%8B%A0%EC%97%AC%EB%8C%80%EC%A0%90" target="_blank" rel="noopener">네이버지도</a>
-            <a class="btn btn--ghost btn--sm" href="https://map.kakao.com/link/search/%EB%8F%99%EA%B2%BD%EC%82%B0%EC%B1%85%20%EC%84%B1%EC%8B%A0%EC%97%AC%EB%8C%80%EC%A0%90" target="_blank" rel="noopener">카카오맵</a>
-          </div>
+        </div>
+        <div class="branch__actions">
+          <a class="btn btn--accent btn--sm" href="tel:050713032666">전화 예약</a>
+          <a class="btn btn--ghost btn--sm" href="https://map.kakao.com/link/search/%EB%8F%99%EA%B2%BD%EC%82%B0%EC%B1%85%20%EC%84%B1%EC%8B%A0%EC%97%AC%EB%8C%80%EC%A0%90" target="_blank" rel="noopener">카카오맵</a>
+          <a class="btn btn--ghost btn--sm" href="https://map.naver.com/p/search/%EB%8F%99%EA%B2%BD%EC%82%B0%EC%B1%85%20%EC%84%B1%EC%8B%A0%EC%97%AC%EB%8C%80%EC%A0%90" target="_blank" rel="noopener">네이버지도</a>
         </div>
       </article>
     </div>
   </div>
 </section>
 
-<!-- ───────────────── 이벤트 · 팁 ───────────────── -->
-<section class="section section--tight" id="event">
+<!-- ───────────────── 예약 · 혜택 ───────────────── -->
+<section class="section section--tight" id="perks">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow">Event &amp; Tip</span>
-      <h2>조금 더 즐기는 방법</h2>
-      <p>리뷰 이벤트와 방문 전에 알면 좋은 안내입니다.</p>
+      <span class="eyebrow">Reserve &amp; Benefit</span>
+      <h2>예약은 30초,<br>혜택은 앱에서 먼저</h2>
+      <p>동경산책의 예약 창구와, 새 메뉴 소식을 가장 먼저 받는 곳입니다.</p>
     </div>
-
-    <div class="event-grid">
-      <!-- ✏️ 수정 구역: 리뷰 이벤트 문구를 사장님 매장 정책에 맞게 바꿔 주세요 -->
-      <div class="card card--event reveal">
-        <h3>영수증 리뷰 이벤트</h3>
-        <p>
-          네이버 플레이스에 <b>영수증 리뷰</b>를 남겨주시면
-          <b>동경 멘보샤 1접시</b>를 드립니다. 세 지점 모두 참여 매장입니다.
-        </p>
-        <p class="fine">기간과 조건은 매장 안내에 따르며, 재료 소진 시 다른 메뉴로 대체될 수 있습니다.</p>
-        <div class="card__cta">
-          <a class="btn btn--ghost btn--sm" href="https://map.naver.com/p/search/%EB%8F%99%EA%B2%BD%EC%82%B0%EC%B1%85" target="_blank" rel="noopener">네이버 플레이스에서 보기</a>
+    <div class="perks">
+      <div class="perk reveal">
+        <h3>캐치테이블 예약 + 할인 쿠폰</h3>
+        <p>석촌호수점은 캐치테이블에서 바로 예약됩니다. 앱 ‘혜택 모아보기’에서 석촌호수점 할인 쿠폰을 받아갈 수 있습니다. 방문 전에 한 번 확인해 보세요.</p>
+        <p class="fine">쿠폰은 선착순·시즌별 운영이며, 재고와 조건은 앱 안내를 따릅니다.</p>
+        <div class="perk__cta">
+          <a class="btn btn--accent btn--sm" href="https://www.catchtable.net/shop/donggyeong_seogchon" target="_blank" rel="noopener">캐치테이블에서 보기</a>
         </div>
       </div>
-
-      <div class="card reveal">
-        <h3>방문 전 체크</h3>
-        <ul class="tips">
-          <li><b>01</b><span>브레이크타임은 15:00–17:00. 이 시간에는 주방이 잠시 쉬어 갑니다.</span></li>
-          <li><b>02</b><span>라스트오더는 20:20. 늦은 저녁은 전화로 자리와 재료를 먼저 확인해 주세요.</span></li>
-          <li><b>03</b><span>주말 점심은 11:30 오픈과 동시에 차는 편입니다. 17:00 직후가 가장 한산합니다.</span></li>
-          <li><b>04</b><span>석촌호수점은 캐치테이블로 미리 예약할 수 있습니다.</span></li>
-          <li><b>05</b><span>4인 이상 단체는 전화 예약을 권합니다. 단체석은 최대 12명까지입니다.</span></li>
-          <li><b>06</b><span>석촌호수점 주차는 근처 송파여성문화회관 공영주차장을 이용해 주세요.</span></li>
-        </ul>
+      <div class="perk reveal">
+        <h3>인스타그램 @d.k.sancheck</h3>
+        <p>새 메뉴와 시즌 한정, 이벤트 소식은 공식 인스타그램에 가장 먼저 올라옵니다. 오늘의 한 상을 눈으로 먼저 확인해 보세요.</p>
+        <p class="fine">매장 사진과 신메뉴 안내가 매주 올라옵니다.</p>
+        <div class="perk__cta">
+          <a class="btn btn--wood btn--sm" href="https://www.instagram.com/d.k.sancheck/" target="_blank" rel="noopener">@d.k.sancheck 보기</a>
+        </div>
       </div>
     </div>
   </div>
@@ -986,16 +1002,17 @@ section[id]{scroll-margin-top:76px}
 <!-- ───────────────── 예약 ───────────────── -->
 <section class="wrap section--tight" id="reserve">
   <div class="band reveal">
+    <img class="band__logo" src="images/logo.png" alt="동경산책 로고" width="78" height="78" loading="lazy">
     <div class="band__inner">
       <span class="eyebrow">Reservation</span>
-      <h2>오늘, 동경산책에서 한 상 어떠세요?</h2>
-      <p>자리와 인원을 알려주시면 준비해 두겠습니다. 석촌호수점은 캐치테이블, 나머지 두 지점은 전화로 예약합니다.</p>
+      <h2>이번 주말, 한 상 미리 잡아두세요</h2>
+      <p>자리와 인원만 알려주시면 준비해 두겠습니다. 석촌호수점은 캐치테이블, 나머지 두 지점은 전화 한 통이면 됩니다.</p>
       <div class="band__actions">
-        <a class="btn btn--wood" href="https://www.catchtable.net/shop/donggyeong_seogchon" target="_blank" rel="noopener">석촌호수점 예약</a>
+        <a class="btn btn--accent" href="https://www.catchtable.net/shop/donggyeong_seogchon" target="_blank" rel="noopener">석촌호수점 예약</a>
         <a class="btn btn--light" href="tel:050713430666">서울대입구점 0507-1343-0666</a>
         <a class="btn btn--light" href="tel:050713032666">성신여대점 0507-1303-2666</a>
       </div>
-      <p class="band__meta"><span>매일 11:30 – 21:00</span> <span>브레이크타임 15:00 – 17:00</span> <span>라스트오더 20:20</span></p>
+      <p class="band__meta"><span>매일 11:30 – 21:00</span> <span>브레이크 평일 15:00–17:00 / 주말 15:40–17:00</span> <span>라스트오더 20:20</span></p>
     </div>
   </div>
 </section>
@@ -1008,12 +1025,12 @@ section[id]{scroll-margin-top:76px}
     <div class="footer__grid">
       <div class="footer__brand">
         <a class="logo" href="#top" aria-label="동경산책 홈">
-          <span class="logo__mark" aria-hidden="true">東</span>
+          <img class="logo__img" src="images/logo.png" alt="동경산책 공식 로고" width="46" height="46">
           <span class="logo__text"><strong>동경산책</strong><span>憧憬散策</span></span>
         </a>
         <p>정갈한 일본 가정식과 롤 정식. 2017년 성신여대에서 시작해 서울 세 곳에서 같은 온도로 차려냅니다.</p>
         <div class="footer__sns">
-          <a href="https://www.instagram.com/dongkyungsancheck/" target="_blank" rel="noopener">인스타그램 @dongkyungsancheck</a>
+          <a href="https://www.instagram.com/d.k.sancheck/" target="_blank" rel="noopener">인스타그램 @d.k.sancheck</a>
         </div>
       </div>
 
@@ -1037,14 +1054,13 @@ section[id]{scroll-margin-top:76px}
       </div>
     </div>
 
-    <!-- ✏️ 수정 구역: 사업자 정보(상호·대표·사업자등록번호)를 실제 정보로 채워 주세요 -->
     <div class="footer__legal">
       <p>
         <span>상호 동경산책(憧憬散策)</span>
         <span>대표 ○○○</span>
         <span>사업자등록번호 ○○○-○○-○○○○○</span>
       </p>
-      <p>© 2026 동경산책. All rights reserved. <span>가격·영업시간은 매장 사정에 따라 변경될 수 있습니다.</span></p>
+      <p>© 2026 동경산책. All rights reserved. <span>사진: 동경산책 공식 인스타그램(@d.k.sancheck) · 가격·영업시간은 매장 사정에 따라 변경될 수 있습니다.</span></p>
     </div>
   </div>
 </footer>
@@ -1076,6 +1092,8 @@ section[id]{scroll-margin-top:76px}
       "servesCuisine": ["일본 가정식", "일식", "롤 정식"],
       "priceRange": "₩₩",
       "telephone": "+82-507-1388-6066",
+      "image": "https://hacks0921.github.io/donggyeong-sanchaek/images/og.jpg",
+      "logo": "https://hacks0921.github.io/donggyeong-sanchaek/images/logo.png",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "백제고분로45길 15 1층 102호",
@@ -1088,7 +1106,7 @@ section[id]{scroll-margin-top:76px}
         "opens": "11:30",
         "closes": "21:00"
       }],
-      "sameAs": ["https://www.instagram.com/dongkyungsancheck/"],
+      "sameAs": ["https://www.instagram.com/d.k.sancheck/"],
       "hasMenu": "https://hacks0921.github.io/donggyeong-sanchaek/#menu",
       "acceptsReservations": "https://www.catchtable.net/shop/donggyeong_seogchon"
     },
@@ -1098,6 +1116,7 @@ section[id]{scroll-margin-top:76px}
       "servesCuisine": ["일본 가정식", "일식", "롤 정식"],
       "priceRange": "₩₩",
       "telephone": "+82-507-1343-0666",
+      "image": "https://hacks0921.github.io/donggyeong-sanchaek/images/og.jpg",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "관악로14길 30 2층",
@@ -1110,7 +1129,7 @@ section[id]{scroll-margin-top:76px}
         "opens": "11:30",
         "closes": "21:00"
       }],
-      "sameAs": ["https://www.instagram.com/dongkyungsancheck/"]
+      "sameAs": ["https://www.instagram.com/d.k.sancheck/"]
     },
     {
       "@type": "Restaurant",
@@ -1118,6 +1137,7 @@ section[id]{scroll-margin-top:76px}
       "servesCuisine": ["일본 가정식", "일식", "롤 정식"],
       "priceRange": "₩₩",
       "telephone": "+82-507-1303-2666",
+      "image": "https://hacks0921.github.io/donggyeong-sanchaek/images/og.jpg",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "보문로34길 45 1층",
@@ -1130,7 +1150,7 @@ section[id]{scroll-margin-top:76px}
         "opens": "11:30",
         "closes": "21:00"
       }],
-      "sameAs": ["https://www.instagram.com/dongkyungsancheck/"]
+      "sameAs": ["https://www.instagram.com/d.k.sancheck/"]
     }
   ]
 }
@@ -1143,7 +1163,7 @@ section[id]{scroll-margin-top:76px}
   /* ── 1. 헤더 스크롤 상태 ─────────────────────────── */
   var header = document.getElementById('header');
   var onScroll = function () {
-    header.classList.toggle('is-scrolled', window.scrollY > 8);
+    header.classList.toggle('is-scrolled', window.scrollY > 40);
   };
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
@@ -1172,7 +1192,7 @@ section[id]{scroll-margin-top:76px}
   });
 
   /* ── 3. 탭 공통 처리 (키보드 좌우 이동 포함) ─────── */
-  function setupTabs(tabSelector, panelAttr, onChange) {
+  function setupTabs(tabSelector, onChange) {
     var tabs = Array.prototype.slice.call(document.querySelectorAll(tabSelector));
     function activate(tab) {
       tabs.forEach(function (t) {
@@ -1198,7 +1218,7 @@ section[id]{scroll-margin-top:76px}
 
   /* ── 4. 상황별 추천 탭 ──────────────────────────── */
   var pickPanels = Array.prototype.slice.call(document.querySelectorAll('.pick__panel'));
-  var pickTabs = setupTabs('#recommend [role="tab"]', null, function (tab) {
+  setupTabs('#recommend [role="tab"]', function (tab) {
     var target = tab.getAttribute('aria-controls');
     pickPanels.forEach(function (p) {
       p.classList.toggle('is-active', p.id === target);
@@ -1210,13 +1230,13 @@ section[id]{scroll-margin-top:76px}
   var menuPhotoJp = document.getElementById('menuPhotoJp');
   var menuPhotoCap = document.getElementById('menuPhotoCap');
   var MENU_PHOTO = {
-    set:  { src: 'img/hero.jpg',         jp: '憧憬八景膳', cap: '한 상에 담은 동경산책의 대표 메뉴' },
-    roll: { src: 'img/dish-roll.jpg',    jp: 'サーモンロール', cap: '생연어와 크림치즈를 말아낸 시그니처 롤' },
-    nabe: { src: 'img/dish-tendon.jpg',  jp: 'エビ天丼', cap: '바삭한 새우튀김을 올린 덮밥 정식' },
-    side: { src: 'img/dish-cocktail.jpg',jp: '東京カクテル', cap: '오렌지를 띄운 하우스 칵테일' }
+    set:  { src: 'images/dish-nabe.jpg',    jp: '憧憬八景膳', cap: '한 상에 담은 동경산책의 대표 메뉴' },
+    roll: { src: 'images/dish-roll.jpg',    jp: 'サーモンロール', cap: '생연어와 크림치즈를 말아낸 시그니처 롤' },
+    nabe: { src: 'images/dish-don.jpg',     jp: 'アボカドサーモン丼', cap: '생연어와 아보카도를 올린 덮밥 정식' },
+    side: { src: 'images/dish-tendon.jpg',  jp: 'エビ天丼', cap: '바삭한 새우튀김을 올린 덮밥 정식' }
   };
   var menuLists = Array.prototype.slice.call(document.querySelectorAll('.menu-list'));
-  setupTabs('#menu .tabs [role="tab"]', null, function (tab) {
+  setupTabs('#menu .tabs [role="tab"]', function (tab) {
     var cat = tab.id.replace('tab-', '');
     menuLists.forEach(function (list) {
       list.classList.toggle('is-active', list.id === 'list-' + cat);
@@ -1275,16 +1295,14 @@ section[id]{scroll-margin-top:76px}
         var state = 'closed';
         var text = '';
         if (t.min < open) {
-          state = 'closed';
           text = '영업 전 · ' + el.getAttribute('data-open') + ' 오픈';
         } else if (t.min >= close) {
-          state = 'closed';
           text = '영업 종료 · 내일 11:30 오픈';
         } else if (brk) {
           var b = brk.split('-');
           if (t.min >= toMin(b[0]) && t.min < toMin(b[1])) {
             state = 'break';
-            text = '브레이크타임 · ' + b[1] + ' 오픈';
+            text = '브레이크 · ' + b[1] + ' 오픈';
           }
         }
         if (!text) {
@@ -1292,7 +1310,12 @@ section[id]{scroll-margin-top:76px}
           text = '영업 중 · ' + el.getAttribute('data-close') + '까지';
         }
         el.setAttribute('data-state', state);
-        el.textContent = text;
+        if (el.classList.contains('status')) {
+          el.textContent = text;
+        } else {
+          var label = el.parentNode.querySelector('[data-label]');
+          if (label) label.textContent = text.replace('영업 중 · ', '').replace('까지', '까지');
+        }
       });
     };
     paint();
@@ -1308,7 +1331,6 @@ section[id]{scroll-margin-top:76px}
     if (!pending.length) return;
     var vh = window.innerHeight || document.documentElement.clientHeight;
     pending = pending.filter(function (el) {
-      // 화면 끝을 지난(또는 화면에 들어온) 요소는 모두 표시 — 빠른 스크롤·앵커 이동에도 안전
       var top = el.getBoundingClientRect().top;
       if (top < vh - 8) { el.classList.add('is-in'); return false; }
       return true;
@@ -1324,9 +1346,6 @@ section[id]{scroll-margin-top:76px}
   window.addEventListener('resize', requestRevealCheck);
   window.addEventListener('load', function () { window.setTimeout(revealCheck, 60); });
   revealCheck();
-
-  /* ── 9. 지도 링크 유틸(추후 지점 추가 시 사용) ───── */
-  window.__dsSetBranch = setBranch;
 })();
 </script>
 </body>
