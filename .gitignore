@@ -1,0 +1,4 @@
+# 배포 제외 파일
+preview/
+*.zip
+.DS_Store
