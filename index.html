@@ -14,12 +14,16 @@
 <meta property="og:url" content="https://hacks0921.github.io/donggyeong-sanchaek/">
 <meta property="og:title" content="정갈한 한 상으로 건네는 일본 가정식 — 동경산책">
 <meta property="og:description" content="생연어 사케롤, 보글보글 스키야키, 제철 한 접시. 2017년 성신여대 골목에서 시작해 세 지점이 같은 마음으로 차려냅니다.">
-<meta property="og:image" content="https://hacks0921.github.io/donggyeong-sanchaek/images/og.jpg">
+<meta property="og:image" content="https://hacks0921.github.io/donggyeong-sanchaek/images/og-v2.jpg">
+<meta property="og:image:secure_url" content="https://hacks0921.github.io/donggyeong-sanchaek/images/og-v2.jpg">
+<meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="자작하게 끓는 스키야키 나베와 생연어 사케롤 — 동경산책의 한 상">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://hacks0921.github.io/donggyeong-sanchaek/images/og.jpg">
+<meta name="twitter:image" content="https://hacks0921.github.io/donggyeong-sanchaek/images/og-v2.jpg">
+<meta name="twitter:image:alt" content="자작하게 끓는 스키야키 나베와 생연어 사케롤 — 동경산책의 한 상">
 
 <link rel="icon" type="image/png" sizes="512x512" href="images/favicon-mark.png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
@@ -69,7 +73,7 @@ body{
 img{max-width:100%;display:block;height:auto}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-h1,h2,h3,h4{font-family:var(--serif);font-weight:600;line-height:1.32;letter-spacing:-.02em;margin:0}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:600;line-height:1.32;letter-spacing:-.018em;margin:0;text-wrap:balance}
 p{margin:0}
 ul,ol{margin:0;padding:0;list-style:none}
 :focus-visible{outline:2px solid var(--matcha);outline-offset:3px;border-radius:6px}
@@ -87,7 +91,7 @@ section[id]{scroll-margin-top:78px}
 }
 .eyebrow::before{content:"";width:24px;height:1px;background:currentColor;opacity:.6}
 .sec-head{max-width:660px;margin-bottom:clamp(28px,4vw,48px)}
-.sec-head h2{font-size:clamp(26px,4vw,40px);margin:.45em 0 .4em;line-height:1.28}
+.sec-head h2{font-size:clamp(26px,4vw,40px);margin:.45em 0 .4em;line-height:1.3;letter-spacing:-.016em}
 .sec-head p{color:var(--muted);font-size:15.5px}
 .jp{font-family:var(--serif);font-size:.72em;letter-spacing:.16em;color:var(--wood-soft);opacity:.9}
 
@@ -119,6 +123,10 @@ section[id]{scroll-margin-top:78px}
   transition:background-color .35s,border-color .35s,color .35s,box-shadow .35s;
   border-bottom:1px solid transparent;
 }
+.header:not(.is-scrolled)::before{
+  content:"";position:absolute;left:0;right:0;top:0;height:170px;z-index:-1;pointer-events:none;
+  background:linear-gradient(180deg,rgba(12,10,8,.52) 0%,rgba(12,10,8,.3) 38%,rgba(12,10,8,.08) 72%,rgba(12,10,8,0) 100%);
+}
 .header.is-scrolled{
   background:rgba(250,247,242,.94);color:var(--ink);
   -webkit-backdrop-filter:saturate(140%) blur(14px);backdrop-filter:saturate(140%) blur(14px);
@@ -132,18 +140,18 @@ section[id]{scroll-margin-top:78px}
   transition:width .3s,height .3s;
 }
 .header.is-scrolled .logo__img{width:44px;height:44px;box-shadow:0 6px 16px -12px rgba(0,0,0,.5)}
-.logo__text{display:flex;flex-direction:column;line-height:1.12;min-width:0}
+.logo__text{display:flex;flex-direction:column;line-height:1.12;min-width:0;text-shadow:0 1px 10px rgba(10,8,6,.55)}
 .logo__text strong{font-family:var(--serif);font-size:17.5px;font-weight:600;letter-spacing:-.01em;white-space:nowrap}
 .logo__text span{font-family:var(--serif);font-size:10px;letter-spacing:.32em;opacity:.75;white-space:nowrap}
 .nav{display:flex;gap:24px;font-size:14.5px;font-weight:600}
-.nav a{position:relative;padding:4px 0;opacity:.9}
+.nav a{position:relative;padding:4px 0;opacity:.94;text-shadow:0 1px 10px rgba(10,8,6,.6),0 1px 2px rgba(10,8,6,.45)}
 .nav a::after{
   content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:currentColor;
   transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease);
 }
 .nav a:hover::after{transform:scaleX(1)}
 .header__cta{display:flex;align-items:center;gap:10px}
-.header__tel{font-size:13.5px;font-weight:700;opacity:.9;white-space:nowrap}
+.header__tel{font-size:13.5px;font-weight:700;opacity:.94;white-space:nowrap;text-shadow:0 1px 10px rgba(10,8,6,.6),0 1px 2px rgba(10,8,6,.45)}
 .header .btn--primary{background:#FFFDF9;color:var(--ink)}
 .header.is-scrolled .btn--primary{background:var(--ink);color:var(--cream)}
 .nav-toggle{
@@ -163,12 +171,12 @@ section[id]{scroll-margin-top:78px}
 /* ── 히어로 ──────────────────────────────────────────── */
 .hero{position:relative;min-height:min(94svh,880px);display:grid;align-items:end;color:#FFFDF9;overflow:hidden;isolation:isolate}
 .hero__bg{position:absolute;inset:0;z-index:-2}
-.hero__bg img{width:100%;height:100%;object-fit:cover;object-position:66% 48%}
+.hero__bg img{width:100%;height:100%;object-fit:cover;object-position:66% 48%;filter:brightness(1.08) saturate(1.12) contrast(1.02)}
 .hero__scrim{
   position:absolute;inset:0;z-index:-1;
   background:
-    linear-gradient(180deg,rgba(16,14,12,.62) 0%,rgba(16,14,12,.18) 32%,rgba(16,14,12,.55) 68%,rgba(16,14,12,.88) 100%),
-    linear-gradient(92deg,rgba(16,14,12,.78) 0%,rgba(16,14,12,.34) 50%,rgba(16,14,12,0) 76%);
+    radial-gradient(80% 84% at 20% 56%,rgba(14,12,10,.66) 0%,rgba(14,12,10,.38) 44%,rgba(14,12,10,0) 78%),
+    linear-gradient(180deg,rgba(14,12,10,.44) 0%,rgba(14,12,10,.04) 22%,rgba(14,12,10,.02) 58%,rgba(14,12,10,.62) 100%);
 }
 .hero__inner{position:relative;width:min(100% - 40px,var(--maxw));margin-inline:auto;padding-block:clamp(120px,17vh,180px) clamp(34px,6vh,64px)}
 .hero__badge{
@@ -178,16 +186,18 @@ section[id]{scroll-margin-top:78px}
   -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
 }
 .hero h1{
-  font-size:clamp(32px,5.4vw,62px);line-height:1.2;letter-spacing:-.035em;
-  margin:18px 0 0;max-width:15em;text-shadow:0 2px 24px rgba(0,0,0,.35);
+  font-size:clamp(31px,5.2vw,60px);line-height:1.24;letter-spacing:-.022em;
+  margin:18px 0 0;max-width:15em;
+  text-shadow:0 2px 22px rgba(10,8,6,.5),0 1px 3px rgba(10,8,6,.42);
 }
-.hero h1 em{font-style:normal;color:#F0C979}
-.hero__lead{margin-top:20px;font-size:clamp(14.5px,1.5vw,17px);max-width:31em;color:rgba(255,253,249,.9)}
+.hero h1 em{font-style:normal;color:#F3CE86}
+.hero__lead{margin-top:20px;font-size:clamp(14.5px,1.5vw,17px);line-height:1.74;letter-spacing:-.004em;max-width:31em;color:rgba(255,253,249,.94);text-shadow:0 1px 14px rgba(10,8,6,.5),0 1px 2px rgba(10,8,6,.3)}
 .hero__actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.hero__note{margin-top:14px;font-size:12.5px;color:rgba(255,253,249,.66)}
+.hero__note{margin-top:14px;font-size:12.5px;color:rgba(255,253,249,.84);text-shadow:0 1px 10px rgba(10,8,6,.6)}
 .hero__trust{
   display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:26px;padding-top:20px;
-  border-top:1px solid rgba(255,253,249,.22);font-size:12.5px;color:rgba(255,253,249,.8);
+  border-top:1px solid rgba(255,253,249,.22);font-size:12.5px;color:rgba(255,253,249,.85);
+  text-shadow:0 1px 10px rgba(10,8,6,.5);
 }
 .hero__trust b{color:#FFFDF9;font-weight:700}
 
@@ -417,9 +427,11 @@ section[id]{scroll-margin-top:78px}
   .logo__text span{font-size:9px}
   .header__cta .btn{min-height:42px;padding:0 16px;font-size:13px}
   .hero{min-height:88svh}
-  .hero__bg img{object-position:62% 50%}
-  .hero__scrim{background:linear-gradient(180deg,rgba(16,14,12,.72) 0%,rgba(16,14,12,.42) 30%,rgba(16,14,12,.62) 62%,rgba(16,14,12,.9) 100%)}
-  .hero h1{font-size:clamp(30px,8.4vw,40px);max-width:11em}
+  .hero__bg img{object-position:62% 50%;filter:brightness(1.07) saturate(1.12) contrast(1.02)}
+  .hero__scrim{background:
+    radial-gradient(150% 76% at 26% 44%,rgba(14,12,10,.64) 0%,rgba(14,12,10,.37) 48%,rgba(14,12,10,.06) 82%),
+    linear-gradient(180deg,rgba(14,12,10,.5) 0%,rgba(14,12,10,.1) 22%,rgba(14,12,10,.04) 56%,rgba(14,12,10,.66) 100%)}
+  .hero h1{font-size:clamp(28px,8.2vw,38px);line-height:1.28;letter-spacing:-.018em;max-width:11.5em}
   .hero__actions .btn{flex:1 1 100%}
   .hero__trust{gap:8px 16px;font-size:12px}
   .livestrip__right{margin-left:0;width:100%;padding-top:2px}
@@ -430,7 +442,9 @@ section[id]{scroll-margin-top:78px}
   .stat:nth-child(even){border-left:1px solid var(--line)}
   .segment-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:4px}
   .segmented{flex-wrap:nowrap;white-space:nowrap}
-  .segmented button{padding:10px 15px;font-size:13.5px}
+  .segmented button{padding:10px 15px;font-size:13.5px;min-height:44px}
+  .tabs button{min-height:44px}
+  .livestrip a{min-height:40px;align-items:center}
   .menu-bar{align-items:flex-start;flex-direction:column;gap:8px}
   .mi{grid-template-columns:1fr auto;gap:12px;padding:15px 0}
   .mi h4{font-size:16px}
@@ -621,7 +635,7 @@ section[id]{scroll-margin-top:78px}
             <li>한 잔 — 오렌지를 띄운 동경 칵테일</li>
             <li>마무리 — 동경 멘보샤 한 접시</li>
           </ul>
-          <p class="pick__price">2인 세트 <strong>3만 원대 중반</strong> · 동경 칵테일 6,000원 <span class="sub">(지점·시간대에 따라 다름)</span></p>
+          <p class="pick__price">2인 세트 <strong>3만 원대</strong>부터 · 동경 칵테일 6,000원 <span class="sub">(지점·시간대에 따라 다름)</span></p>
           <div class="pick__actions">
             <a class="btn btn--accent btn--sm" href="https://www.catchtable.net/shop/donggyeong_seogchon" target="_blank" rel="noopener">석촌호수점 예약</a>
             <a class="btn btn--ghost btn--sm" href="#branches">지점 보기</a>
@@ -661,7 +675,7 @@ section[id]{scroll-margin-top:78px}
             <li>사이드 — 난반 치킨 가라아게 · 동경 멘보샤</li>
             <li>한 잔 — 동경 칵테일 · 하이랜드 하이볼 · 생맥주</li>
           </ul>
-          <p class="pick__price">4인 세트 <strong>7만 원대</strong> · 사이드 5,000원대 <span class="sub">(지점·시점에 따라 다름)</span></p>
+          <p class="pick__price">4인 세트 <strong>7만 원대</strong> · 사이드 5,000원대 <span class="sub" style="white-space:nowrap">(지점·시점에 따라 다름)</span></p>
           <div class="pick__actions">
             <a class="btn btn--wood btn--sm" href="tel:050713886066">단체 예약 문의</a>
             <a class="btn btn--ghost btn--sm" href="#branches">지점 보기</a>
@@ -1066,7 +1080,7 @@ section[id]{scroll-margin-top:78px}
           <li><b>석촌호수점</b><span>0507-1388-6066</span></li>
           <li><b>서울대입구점</b><span>0507-1343-0666</span></li>
           <li><b>성신여대점</b><span>0507-1303-2666</span></li>
-          <li><b>영업시간</b><span>매일 11:30 – 21:00 (브레이크 15:00 – 17:00)</span></li>
+          <li><b>영업시간</b><span>매일 11:30 – 21:00 (브레이크 평일 15:00–17:00 · 주말 15:40–17:00)</span></li>
         </ul>
       </div>
     </div>
@@ -1074,8 +1088,7 @@ section[id]{scroll-margin-top:78px}
     <div class="footer__legal">
       <p>
         <span>상호 동경산책(憧憬散策)</span>
-        <span>대표 ○○○</span>
-        <span>사업자등록번호 ○○○-○○-○○○○○</span>
+        <!-- 사장님 확인 후 아래 두 항목을 실제 정보로 넣어 주세요: 대표 ○○○ · 사업자등록번호 ○○○-○○-○○○○○ -->
       </p>
       <p>© 2026 동경산책. All rights reserved. <span>사진: 동경산책 공식 인스타그램(@d.k.sancheck) · 가격·영업시간은 매장 사정에 따라 변경될 수 있습니다.</span></p>
     </div>
@@ -1109,7 +1122,7 @@ section[id]{scroll-margin-top:78px}
       "servesCuisine": ["일본 가정식", "일식", "롤 정식"],
       "priceRange": "₩₩",
       "telephone": "+82-507-1388-6066",
-      "image": "https://hacks0921.github.io/donggyeong-sanchaek/images/og.jpg",
+      "image": "https://hacks0921.github.io/donggyeong-sanchaek/images/og-v2.jpg",
       "logo": "https://hacks0921.github.io/donggyeong-sanchaek/images/logo.png",
       "address": {
         "@type": "PostalAddress",
@@ -1133,7 +1146,7 @@ section[id]{scroll-margin-top:78px}
       "servesCuisine": ["일본 가정식", "일식", "롤 정식"],
       "priceRange": "₩₩",
       "telephone": "+82-507-1343-0666",
-      "image": "https://hacks0921.github.io/donggyeong-sanchaek/images/og.jpg",
+      "image": "https://hacks0921.github.io/donggyeong-sanchaek/images/og-v2.jpg",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "관악로14길 30 2층",
@@ -1154,7 +1167,7 @@ section[id]{scroll-margin-top:78px}
       "servesCuisine": ["일본 가정식", "일식", "롤 정식"],
       "priceRange": "₩₩",
       "telephone": "+82-507-1303-2666",
-      "image": "https://hacks0921.github.io/donggyeong-sanchaek/images/og.jpg",
+      "image": "https://hacks0921.github.io/donggyeong-sanchaek/images/og-v2.jpg",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "보문로34길 45 1층",
