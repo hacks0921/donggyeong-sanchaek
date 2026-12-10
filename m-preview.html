@@ -4,16 +4,26 @@
 <meta charset="utf-8">
 <title>mobile preview</title>
 <style>
-  body{margin:0;background:#2a2724;font-family:sans-serif;display:flex;gap:14px;padding:10px;align-items:flex-start}
+  body{margin:0;background:#2a2724;font-family:sans-serif;display:flex;gap:12px;padding:8px;align-items:flex-start}
   figure{margin:0}
-  iframe{width:390px;height:820px;border:0;border-radius:16px;background:#fff;display:block}
-  figcaption{color:#cfc6bb;font-size:11px;padding:4px 2px}
+  iframe{width:390px;height:844px;border:0;border-radius:14px;background:#fff;display:block}
+  figcaption{color:#cfc6bb;font-size:11px;padding:4px 2px;font-family:sans-serif}
 </style>
 </head>
 <body>
-<figure><iframe src="./?v=4" title="m1"></iframe><figcaption>#top</figcaption></figure>
-<figure><iframe src="./?v=4#recommend" title="m2"></iframe><figcaption>#recommend</figcaption></figure>
-<figure><iframe src="./?v=4#menu" title="m3"></iframe><figcaption>#menu</figcaption></figure>
-<figure><iframe src="./?v=4#branches" title="m4"></iframe><figcaption>#branches</figcaption></figure>
+<figure><iframe data-anchor="top" src="./?v=5"></iframe><figcaption>hero</figcaption></figure>
+<figure><iframe data-anchor="recommend" src="./?v=5"></iframe><figcaption>#recommend</figcaption></figure>
+<figure><iframe data-anchor="menu" src="./?v=5"></iframe><figcaption>#menu</figcaption></figure>
+<figure><iframe data-anchor="branches" src="./?v=5"></iframe><figcaption>#branches</figcaption></figure>
+<script>
+  document.querySelectorAll('iframe[data-anchor]').forEach(function (f) {
+    f.addEventListener('load', function () {
+      var a = f.getAttribute('data-anchor');
+      if (a === 'top') return;
+      var w = f.contentWindow, el = w.document.getElementById(a);
+      if (el) w.scrollTo(0, el.getBoundingClientRect().top + w.scrollY - 60);
+    });
+  });
+</script>
 </body>
 </html>
